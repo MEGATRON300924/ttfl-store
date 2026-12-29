@@ -142,7 +142,7 @@ export default function SellPage() {
   if (step === "marketplace") return (
     <div className="shell py-10 sm:py-14">
       <div className="mx-auto max-w-3xl">
-        <p className="text-[11px] font-bold uppercase tracking-[.16em] text-ember-600">Seller onboarding</p>
+        <p className="text-[11px] font-bold text-ember-600">Seller onboarding</p>
         <h1 className="mt-2 text-2xl font-bold text-graphite-900 sm:text-3xl">What do you want to sell?</h1>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-graphite-600">Choose the marketplace that best fits your business. You can use your TTFL account across TTFL Store, TTFL Cars, TTFL Homes and TTFL Foods.</p>
         {error && <p role="alert" className="mt-5 rounded-[7px] bg-ember-100 px-3 py-2 text-sm text-ember-700">{error}</p>}
@@ -165,7 +165,7 @@ export default function SellPage() {
       <div className="mx-auto w-full max-w-2xl">
         <button onClick={() => setStep("marketplace")} className="text-sm font-semibold text-ember-600 hover:text-ember-700">← Change marketplace</button>
         <div className="mt-4">
-          <p className="text-[11px] font-bold uppercase tracking-[.16em] text-ember-600">Seller onboarding · {marketplaces.find(x => x[0] === marketplace)?.[1]}</p>
+          <p className="text-[11px] font-bold text-ember-600">Seller onboarding · {marketplaces.find(x => x[0] === marketplace)?.[1]}</p>
           <h1 className="mt-2 text-2xl font-bold text-graphite-900">Set up your store</h1>
           <p className="mt-1 text-sm text-graphite-600">Your TTFL account is already signed in. Complete the storefront details below.</p>
         </div>

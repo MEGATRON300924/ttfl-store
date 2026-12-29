@@ -73,7 +73,7 @@ export default async function StoreReviewsPage({
           ← Back to {data.store.storeName}
         </Link>
 
-        <section className="mt-5 rounded-[28px] border border-graphite-200 bg-white p-5 shadow-card sm:p-7">
+        <section className="mt-5 rounded-3xl border border-graphite-200 bg-white p-5 shadow-card sm:p-7">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-center gap-4">
               {data.store.logoUrl ? (

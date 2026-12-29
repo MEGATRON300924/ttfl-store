@@ -50,11 +50,11 @@ export function ComingSoonWaitlist({ productId, productName }: { productId: stri
   }
 
   return (
-    <section className="overflow-hidden rounded-[22px] border border-ember-200 bg-gradient-to-br from-ember-50 via-white to-cloud-50 p-5 shadow-sm dark:border-ember-900 dark:from-graphite-900 dark:via-graphite-900 dark:to-graphite-950">
+    <section className="overflow-hidden rounded-3xl border border-ember-200 bg-gradient-to-br from-ember-50 via-white to-cloud-50 p-5 shadow-sm dark:border-ember-900 dark:from-graphite-900 dark:via-graphite-900 dark:to-graphite-950">
       <div className="flex items-start gap-3">
         <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-ember-600 text-white shadow-sm"><BellRing className="h-5 w-5" /></span>
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-700 dark:text-ember-400">Coming Soon waitlist</p>
+          <p className="text-xs font-bold text-ember-700 dark:text-ember-400">Coming Soon waitlist</p>
           <h2 className="mt-1 text-lg font-bold text-graphite-900 dark:text-white">Be first when {productName} arrives</h2>
           <p className="mt-1 text-sm leading-5 text-graphite-600 dark:text-graphite-400">Join the public launch list and we’ll notify you when this product becomes available.</p>
         </div>

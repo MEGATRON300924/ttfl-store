@@ -112,7 +112,7 @@ export default function FounderPage() {
               </div>
             </div>
             <div>
-              <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-ember-600">The person behind the venture</p>
+              <p className="mb-3 text-xs font-bold text-ember-600">The person behind the venture</p>
               <h1 className="text-3xl font-extrabold tracking-tight text-graphite-950 dark:text-white sm:text-5xl">Zion Opaaje</h1>
               <p className="mt-2 text-base font-semibold text-graphite-600 dark:text-graphite-300">MegaTron · Founder of The Tron Forge Limited</p>
               <p className="mt-6 max-w-2xl text-sm leading-7 text-graphite-600 dark:text-graphite-300 sm:text-base">
@@ -138,7 +138,7 @@ export default function FounderPage() {
 
         <section className="py-12 sm:py-16">
           <div className="mb-7 max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">The timeline</p>
+            <p className="text-xs font-bold text-ember-600">The timeline</p>
             <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-graphite-950 dark:text-white sm:text-3xl">Building across connected ventures</h2>
             <p className="mt-3 text-sm leading-6 text-graphite-600 dark:text-graphite-400">Three milestones mark the development of the company and its products.</p>
           </div>

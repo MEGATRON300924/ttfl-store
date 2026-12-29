@@ -105,7 +105,7 @@ export default function BlackFridayAdminPage() {
           <div className="mt-4 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
             <div className="flex items-start gap-3">
               <span className="grid h-12 w-12 shrink-0 place-items-center rounded-card bg-graphite-950 text-ember-500"><Flame className="h-6 w-6" /></span>
-              <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-700">Campaign control centre</p><h1 className="mt-1 text-2xl font-bold text-graphite-950">Black Friday Special</h1><p className="mt-1 max-w-xl text-sm leading-6 text-graphite-600">Control the campaign storefront, schedule, search metadata and promotional rules from one place.</p></div>
+              <div><p className="text-xs font-bold text-ember-700">Campaign control centre</p><h1 className="mt-1 text-2xl font-bold text-graphite-950">Black Friday Special</h1><p className="mt-1 max-w-xl text-sm leading-6 text-graphite-600">Control the campaign storefront, schedule, search metadata and promotional rules from one place.</p></div>
             </div>
             <span className={`inline-flex w-fit items-center gap-2 rounded-full px-3 py-1.5 text-xs font-bold ${status === "Live" ? "bg-verified-100 text-verified-700" : status === "Scheduled" ? "bg-amber-100 text-amber-800" : "bg-cloud-100 text-graphite-700"}`}><span className="h-2 w-2 rounded-full bg-current" />{status}</span>
           </div>

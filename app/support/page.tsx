@@ -14,7 +14,7 @@ export default function SupportPage() {
     <div className="shell py-8 sm:py-10">
       <div className="mx-auto max-w-5xl">
         <div className="text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">TTFL Support</p>
+          <p className="text-xs font-bold text-ember-600">TTFL Support</p>
           <h1 className="mt-2 text-3xl font-bold text-graphite-900">How can we help?</h1>
           <p className="mx-auto mt-2 max-w-2xl text-sm leading-6 text-graphite-600">Get help with TTFL Store, TTFL Cars, TTFL Homes, your account, orders, and marketplace listings.</p>
         </div>

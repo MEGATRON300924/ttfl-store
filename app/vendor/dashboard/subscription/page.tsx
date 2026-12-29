@@ -65,7 +65,7 @@ export default function VendorSubscriptionPage() {
         <div className="mt-5 rounded-card border border-graphite-200 bg-white p-5">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-graphite-400">{subscription.status === "EXPIRED" ? "Previous plan" : "Current plan"}</p>
+              <p className="text-xs font-semibold text-graphite-400">{subscription.status === "EXPIRED" ? "Previous plan" : "Current plan"}</p>
               <p className="mt-1 text-lg font-bold text-graphite-900">{subscription.plan.name}</p>
               <p className="mt-1 text-sm text-graphite-500">
                 {subscription.status === "EXPIRED"

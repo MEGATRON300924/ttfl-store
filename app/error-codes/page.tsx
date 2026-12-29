@@ -125,7 +125,7 @@ export default function ErrorCodeCheckerPage() {
     <div className="shell py-8 sm:py-10">
       <div className="mx-auto max-w-5xl">
         <div className="text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">TTFL Store Support</p>
+          <p className="text-xs font-bold text-ember-600">TTFL Store Support</p>
           <h1 className="mt-2 text-3xl font-bold text-graphite-900">Error Code Checker</h1>
           <p className="mx-auto mt-2 max-w-2xl text-sm leading-6 text-graphite-600">
             Enter a TTFL Store error code to understand what happened and what to do next.
@@ -193,7 +193,7 @@ export default function ErrorCodeCheckerPage() {
               </div>
             ) : (
               <>
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-600">
+                <p className="text-xs font-bold text-ember-600">
                   {selected.category}
                 </p>
                 <div className="mt-2 flex items-center gap-2">
@@ -214,12 +214,12 @@ export default function ErrorCodeCheckerPage() {
                 <h2 className="mt-4 text-lg font-bold text-graphite-900">{selected.title}</h2>
 
                 <div className="mt-4 rounded-[8px] bg-cloud-100 p-4">
-                  <p className="text-xs font-semibold uppercase tracking-wide text-graphite-500">What it means</p>
+                  <p className="text-xs font-semibold text-graphite-500">What it means</p>
                   <p className="mt-1 text-sm leading-6 text-graphite-800">{selected.meaning}</p>
                 </div>
 
                 <div className="mt-3 rounded-[8px] bg-verified-100 p-4">
-                  <p className="text-xs font-semibold uppercase tracking-wide text-verified-700">What to do</p>
+                  <p className="text-xs font-semibold text-verified-700">What to do</p>
                   <p className="mt-1 text-sm leading-6 text-graphite-800">{selected.action}</p>
                 </div>
 

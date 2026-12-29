@@ -53,7 +53,7 @@ export function TermsGate() {
           <div className="flex items-start gap-4">
             <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-ember-100 text-ember-700 dark:bg-ember-950/50 dark:text-ember-300"><FileText className="h-5 w-5" /></span>
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-600">TTFL Store · Updated Terms</p>
+              <p className="text-xs font-bold text-ember-600">TTFL Store · Updated Terms</p>
               <h2 id="terms-gate-title" className="mt-1 text-xl font-bold text-graphite-900 dark:text-white">Please review our Terms and Conditions</h2>
             </div>
           </div>

@@ -76,7 +76,7 @@ export function BroadcastPopup() {
             <Megaphone className="h-5 w-5" />
           </span>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-ember-600">TTFL Store</p>
+            <p className="text-xs font-semibold text-ember-600">TTFL Store</p>
             <h2 className="mt-1 text-lg font-bold text-graphite-900">{item.title}</h2>
             <p className="mt-2 whitespace-pre-line text-sm leading-6 text-graphite-700">{item.message}</p>
           </div>

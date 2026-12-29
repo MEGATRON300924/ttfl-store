@@ -62,7 +62,7 @@ export default function OrderPage() {
     <GoogleCustomerReviewsOptIn orderId={order.orderNumber} email={user?.email ?? ""} deliveryCountry={order.deliveryCountry} estimatedDeliveryDate={estimatedDeliveryDate} enabled={order.paymentStatus === "PAID" && Boolean(user?.email)} />
     <Link href="/account" className="inline-flex items-center gap-2 text-sm font-medium text-graphite-600 hover:text-ember-600"><ArrowLeft className="h-4 w-4" /> Back to account</Link>
     <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
-      <div><p className="text-xs font-semibold uppercase tracking-wide text-graphite-500">Order</p><h1 className="mt-1 font-mono text-2xl font-bold text-graphite-900">{order.orderNumber}</h1><p className="mt-1 text-sm text-graphite-500">{new Date(order.createdAt).toLocaleDateString("en-NG", { dateStyle: "medium" })}</p></div>
+      <div><p className="text-xs font-semibold text-graphite-500">Order</p><h1 className="mt-1 font-mono text-2xl font-bold text-graphite-900">{order.orderNumber}</h1><p className="mt-1 text-sm text-graphite-500">{new Date(order.createdAt).toLocaleDateString("en-NG", { dateStyle: "medium" })}</p></div>
       <Link href={`/orders/track?order=${encodeURIComponent(order.orderNumber)}`} className="inline-flex items-center gap-2 rounded-card border border-graphite-300 px-4 py-2.5 text-sm font-semibold text-graphite-900 hover:bg-cloud-100"><Truck className="h-4 w-4" /> Track order</Link>
     </div>
 

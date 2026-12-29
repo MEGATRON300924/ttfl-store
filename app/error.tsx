@@ -48,7 +48,7 @@ export default function Error({
 
       {error.referenceCode && (
         <div className="mt-5 w-full max-w-sm rounded-card border border-graphite-200 bg-white p-4 text-left shadow-sm">
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-graphite-500">
+          <p className="text-xs font-semibold text-graphite-500">
             TTFL error code
           </p>
           <div className="mt-2 flex items-center gap-2">

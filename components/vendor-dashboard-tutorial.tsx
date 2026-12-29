@@ -115,7 +115,7 @@ export function VendorDashboardTutorial({ open = false, onComplete }: TutorialPr
       <div className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-card border border-graphite-200 bg-white shadow-2xl dark:border-graphite-700 dark:bg-graphite-950">
         <div className="sticky top-0 flex items-center justify-between border-b border-graphite-200 bg-white/95 px-5 py-4 backdrop-blur dark:border-graphite-800 dark:bg-graphite-950/95">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-ember-600">TTFL Store Vendor Guide</p>
+            <p className="text-xs font-semibold text-ember-600">TTFL Store Vendor Guide</p>
             <h2 id="vendor-tutorial-title" className="mt-1 text-lg font-bold text-graphite-900 dark:text-white">Welcome to your vendor dashboard 👋</h2>
           </div>
           <button type="button" onClick={finish} aria-label="Close tutorial" className="rounded-full p-2 text-graphite-500 hover:bg-cloud-100 hover:text-graphite-900 dark:hover:bg-graphite-800 dark:hover:text-white">
@@ -137,7 +137,7 @@ export function VendorDashboardTutorial({ open = false, onComplete }: TutorialPr
               <CurrentIcon className="h-6 w-6" />
             </span>
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-graphite-500">Step {step + 1} of {sections.length}</p>
+              <p className="text-xs font-semibold text-graphite-500">Step {step + 1} of {sections.length}</p>
               <h3 className="mt-1 text-xl font-bold text-graphite-900 dark:text-white">{current.title}</h3>
               <p className="mt-2 text-sm leading-6 text-graphite-600 dark:text-graphite-300">{current.body}</p>
             </div>

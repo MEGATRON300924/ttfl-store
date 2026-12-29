@@ -44,7 +44,7 @@ export default function ReportStorePage({ searchParams }: { searchParams: { vend
 
   return <div className="shell py-8 sm:py-10"><div className="mx-auto max-w-2xl">
     <Link href={searchParams.vendorId ? "/store/"+encodeURIComponent(searchParams.store||"") : "/support"} className="inline-flex items-center gap-1 text-xs font-semibold text-graphite-600 hover:text-ember-600"><ArrowLeft className="h-3.5 w-3.5"/>Back</Link>
-    <div className="mt-4"><p className="text-xs font-bold uppercase tracking-[.18em] text-ember-600">TTFL Store Safety</p><h1 className="mt-2 text-3xl font-bold text-graphite-900">Report a store</h1><p className="mt-2 text-sm leading-6 text-graphite-600">If you believe a store is involved in a scam, fraud, counterfeit sales, misleading activity, or another serious issue, tell us what happened and provide evidence.</p></div>
+    <div className="mt-4"><p className="text-xs font-bold text-ember-600">TTFL Store Safety</p><h1 className="mt-2 text-3xl font-bold text-graphite-900">Report a store</h1><p className="mt-2 text-sm leading-6 text-graphite-600">If you believe a store is involved in a scam, fraud, counterfeit sales, misleading activity, or another serious issue, tell us what happened and provide evidence.</p></div>
     <form onSubmit={submit} className="mt-7 rounded-card border border-graphite-200 bg-white p-5 sm:p-6">
       <div className="space-y-4">
         <label className="block text-sm"><span className="mb-1 block font-medium text-graphite-700">Reason</span><select value={reason} onChange={e=>setReason(e.target.value as typeof reason)} className="w-full rounded-[7px] border border-graphite-200 px-3 py-2.5">{reasons.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>

@@ -39,7 +39,7 @@ function TrackingMap({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVendor
     const directions = vendorOrder.deliveryDestination
       ? "https://www.google.com/maps/dir/?api=1&origin=" + encodeURIComponent(lat + "," + lon) + "&destination=" + encodeURIComponent(vendorOrder.deliveryDestination.latitude + "," + vendorOrder.deliveryDestination.longitude)
       : "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(lat + "," + lon);
-    return <div className="overflow-hidden rounded-[28px] border border-graphite-200 bg-white">
+    return <div className="overflow-hidden rounded-3xl border border-graphite-200 bg-white">
       <div className="flex items-center justify-between gap-3 border-b border-graphite-100 px-4 py-3">
         <div><p className="text-xs font-bold text-graphite-950">Rider location</p><p className="mt-0.5 text-[10px] text-emerald-700">GPS received · {new Date(point.updatedAt).toLocaleTimeString("en-NG",{hour:"2-digit",minute:"2-digit",second:"2-digit"})}</p></div>
         <span className="rounded-full bg-emerald-50 px-3 py-1.5 text-[10px] font-bold text-emerald-700">LIVE</span>
@@ -58,7 +58,7 @@ function TrackingMap({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVendor
   const route = "M74 286 C150 254 150 176 248 178 S365 302 452 235 S570 122 730 74";
 
   return (
-    <div className="relative overflow-hidden rounded-[28px] border border-graphite-200 bg-[#eef2f4]">
+    <div className="relative overflow-hidden rounded-3xl border border-graphite-200 bg-[#eef2f4]">
       <div className="absolute inset-0 opacity-70" aria-hidden="true">
         <svg viewBox="0 0 800 360" preserveAspectRatio="none" className="h-full w-full">
           <defs>
@@ -85,7 +85,7 @@ function TrackingMap({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVendor
         </div>
 
         <div className="absolute right-4 top-4 z-10 rounded-2xl border border-white/80 bg-white/95 px-3 py-2 text-right shadow-lg backdrop-blur">
-          <p className="text-[10px] font-bold uppercase tracking-wider text-graphite-500">Estimated arrival</p>
+          <p className="text-[10px] font-bold text-graphite-500">Estimated arrival</p>
           <p className="mt-0.5 text-sm font-bold text-graphite-950">{estimate.toLocaleDateString("en-NG", { weekday: "short", day: "numeric", month: "short" })}</p>
         </div>
 
@@ -98,7 +98,7 @@ function TrackingMap({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVendor
 
         {currentEvent && (
           <div className="absolute z-20" style={{ left: `${8 + progress * 84}%`, top: `${74 - progress * 61}%`, transform: "translate(-50%, -50%)" }}>
-            <div className="relative flex h-20 w-24 items-center justify-center rounded-[22px] border border-white bg-white shadow-[0_14px_30px_rgba(15,23,42,.2)]">
+            <div className="relative flex h-20 w-24 items-center justify-center rounded-3xl border border-white bg-white shadow-[0_14px_30px_rgba(15,23,42,.2)]">
               <span className="absolute -bottom-2 left-1/2 h-4 w-4 -translate-x-1/2 rotate-45 border-b border-r border-white bg-white" />
               <TrackingVehicleAvatar type={currentEvent.avatar} size="md" />
               <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 rounded-full bg-emerald-500 ring-4 ring-emerald-100" />
@@ -106,11 +106,11 @@ function TrackingMap({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVendor
           </div>
         )}
 
-        <div className="absolute bottom-4 left-4 right-4 z-10 flex flex-wrap items-center justify-between gap-3 rounded-[22px] border border-white/80 bg-white/95 p-3 shadow-xl backdrop-blur">
+        <div className="absolute bottom-4 left-4 right-4 z-10 flex flex-wrap items-center justify-between gap-3 rounded-3xl border border-white/80 bg-white/95 p-3 shadow-xl backdrop-blur">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-ember-100 text-ember-600"><Truck className="h-5 w-5" /></div>
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-wider text-graphite-500">Status</p>
+              <p className="text-[10px] font-bold text-graphite-500">Status</p>
               <p className="text-sm font-bold text-graphite-950">{currentEvent?.title || checkpoints[current - 1]}</p>
             </div>
           </div>
@@ -129,16 +129,16 @@ function VendorTracking({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVen
   const riderPhone = lastEvent?.riderPhone;
 
   return (
-    <section className="overflow-hidden rounded-[30px] border border-graphite-200 bg-white shadow-[0_10px_40px_rgba(15,23,42,.06)]">
+    <section className="overflow-hidden rounded-3xl border border-graphite-200 bg-white shadow-[0_10px_40px_rgba(15,23,42,.06)]">
       <div className="border-b border-graphite-100 px-4 pb-4 pt-5 sm:px-6">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-ember-600">{vendorOrder.vendor.storeName}</p>
+            <p className="text-[11px] font-bold text-ember-600">{vendorOrder.vendor.storeName}</p>
             <h2 className="mt-1 text-xl font-bold tracking-tight text-graphite-950">Your delivery</h2>
             <p className="mt-1 text-xs text-graphite-500">Updated automatically while your order is moving.</p>
           </div>
           <div className="hidden rounded-2xl bg-graphite-50 px-3 py-2 text-right sm:block">
-            <p className="text-[10px] font-bold uppercase tracking-wider text-graphite-500">Arrives</p>
+            <p className="text-[10px] font-bold text-graphite-500">Arrives</p>
             <p className="text-sm font-bold text-graphite-900">{estimate.toLocaleDateString("en-NG", { weekday: "short", day: "numeric", month: "short" })}</p>
           </div>
         </div>
@@ -148,7 +148,7 @@ function VendorTracking({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVen
         <TrackingMap vendorOrder={vendorOrder} createdAt={createdAt} />
 
         {lastEvent && (
-          <div className="mt-4 flex flex-col gap-4 rounded-[24px] border border-graphite-100 bg-graphite-50 p-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-4 flex flex-col gap-4 rounded-3xl border border-graphite-100 bg-graphite-50 p-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-center gap-3">
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-700"><Check className="h-5 w-5" /></div>
               <div>
@@ -160,7 +160,7 @@ function VendorTracking({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVen
               <div className="flex items-center gap-3 border-t border-graphite-200 pt-3 sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0">
                 <TrackingVehicleAvatar type={lastEvent.avatar} size="sm" />
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-wider text-graphite-500">Rider</p>
+                  <p className="text-[10px] font-bold text-graphite-500">Rider</p>
                   <p className="text-sm font-bold text-graphite-900">{rider}</p>
                   {riderPhone && <a href={`tel:${riderPhone}`} className="mt-0.5 flex items-center gap-1 text-xs font-semibold text-ember-600"><Phone className="h-3 w-3" />{riderPhone}</a>}
                 </div>
@@ -169,7 +169,7 @@ function VendorTracking({ vendorOrder, createdAt }: { vendorOrder: ApiTrackedVen
           </div>
         )}
 
-        <div className="mt-5 rounded-[24px] border border-graphite-100 bg-white p-4">
+        <div className="mt-5 rounded-3xl border border-graphite-100 bg-white p-4">
           <div className="mb-4 flex items-center justify-between">
             <div><p className="text-xs font-bold text-graphite-950">Delivery progress</p><p className="mt-0.5 text-[11px] text-graphite-500">Five simple checkpoints from store to door.</p></div>
             <span className="rounded-full bg-ember-100 px-2.5 py-1 text-[10px] font-bold text-ember-700">{current}/5</span>
@@ -302,7 +302,7 @@ function TrackOrderContent() {
   const itemCount = useMemo(() => result?.vendorOrders.reduce((sum, order) => sum + order.items.length, 0) ?? 0, [result]);
 
   if (linkToken && linkLoading && !result) {
-    return <div className="shell py-16 text-center"><p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">TTFL delivery</p><h1 className="mt-2 text-3xl font-bold text-graphite-900">Loading your order…</h1><p className="mt-2 text-sm text-graphite-600">Opening your secure tracking page.</p></div>;
+    return <div className="shell py-16 text-center"><p className="text-xs font-bold text-ember-600">TTFL delivery</p><h1 className="mt-2 text-3xl font-bold text-graphite-900">Loading your order…</h1><p className="mt-2 text-sm text-graphite-600">Opening your secure tracking page.</p></div>;
   }
 
   return (
@@ -316,14 +316,14 @@ function TrackOrderContent() {
             <div className="flex items-center gap-2 text-xs font-semibold text-graphite-500"><RefreshCw className="h-3.5 w-3.5" /> Auto-updates every 30s</div>
           </div>
 
-          <div className="mb-6 rounded-[30px] bg-graphite-950 px-5 py-6 text-white shadow-xl sm:px-7">
+          <div className="mb-6 rounded-3xl bg-graphite-950 px-5 py-6 text-white shadow-xl sm:px-7">
             <div className="flex flex-wrap items-end justify-between gap-5">
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-orange-300">TTFL delivery</p>
+                <p className="text-[11px] font-bold text-orange-300">TTFL delivery</p>
                 <h1 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Track your order</h1>
                 <p className="mt-2 max-w-xl text-sm leading-6 text-white/65">A clean, live delivery view from the store to your door.</p>
               </div>
-              {result && <div className="rounded-2xl bg-white/10 px-4 py-3 backdrop-blur"><p className="text-[10px] font-bold uppercase tracking-wider text-white/50">Order</p><p className="mt-1 font-mono text-sm font-bold">{result.orderNumber}</p></div>}
+              {result && <div className="rounded-2xl bg-white/10 px-4 py-3 backdrop-blur"><p className="text-[10px] font-bold text-white/50">Order</p><p className="mt-1 font-mono text-sm font-bold">{result.orderNumber}</p></div>}
             </div>
           </div>
 
@@ -331,14 +331,14 @@ function TrackOrderContent() {
 
           {!linkToken && !demo && (
             user ? (
-              <form onSubmit={lookup} className="mb-6 rounded-[26px] border border-graphite-200 bg-white p-4 shadow-sm sm:p-5">
+              <form onSubmit={lookup} className="mb-6 rounded-3xl border border-graphite-200 bg-white p-4 shadow-sm sm:p-5">
                 <div className="grid gap-3 sm:grid-cols-[1fr_auto]">
                   <label className="text-sm"><span className="mb-1 block text-xs font-bold text-graphite-700">Order number</span><input value={orderNumber} onChange={(event) => setOrderNumber(event.target.value)} placeholder="TTFL-2026-123456" required className="w-full rounded-2xl border border-graphite-200 bg-graphite-50 px-3.5 py-3 outline-none transition focus:border-ember-500 focus:bg-white" /></label>
                   <button disabled={loading || authLoading} className="mt-auto rounded-2xl bg-ember-600 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-ember-700 disabled:opacity-60">{loading ? "Finding…" : "Track order"}</button>
                 </div>
               </form>
             ) : (
-              <div className="mb-6 rounded-[26px] border border-graphite-200 bg-white p-5 shadow-sm">
+              <div className="mb-6 rounded-3xl border border-graphite-200 bg-white p-5 shadow-sm">
                 <div className="flex items-start gap-3">
                   <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-ember-100 text-ember-700"><LogIn className="h-5 w-5" /></div>
                   <div>
@@ -356,7 +356,7 @@ function TrackOrderContent() {
           {result && (
             <div>
               <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
-                <div><p className="text-xs font-bold uppercase tracking-wider text-graphite-400">Shipment</p><p className="mt-1 text-sm font-bold text-graphite-900">{itemCount} product item{itemCount === 1 ? "" : "s"} · Payment {result.paymentStatus.toLowerCase()}</p></div>
+                <div><p className="text-xs font-bold text-graphite-400">Shipment</p><p className="mt-1 text-sm font-bold text-graphite-900">{itemCount} product item{itemCount === 1 ? "" : "s"} · Payment {result.paymentStatus.toLowerCase()}</p></div>
                 {lastUpdated && <p className="text-xs text-graphite-400">Last updated {lastUpdated.toLocaleTimeString("en-NG", { hour: "2-digit", minute: "2-digit" })}</p>}
               </div>
               <div className="flex flex-col gap-5">{result.vendorOrders.map((vendorOrder) => <VendorTracking key={vendorOrder.id} vendorOrder={vendorOrder} createdAt={result.createdAt} />)}</div>

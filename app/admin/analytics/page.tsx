@@ -147,7 +147,7 @@ export default function AdminAnalyticsPage() {
 
         <div className="mt-4 overflow-x-auto rounded-card border border-graphite-200">
           <table className="min-w-full text-left text-sm">
-            <thead className="bg-cloud-100 text-xs uppercase tracking-wide text-graphite-600">
+            <thead className="bg-cloud-100 text-xs text-graphite-600">
               <tr>
                 <th className="px-4 py-3 font-semibold">User</th>
                 <th className="px-4 py-3 font-semibold">Role</th>
@@ -190,7 +190,7 @@ export default function AdminAnalyticsPage() {
         </div>
       </section>
 
-      <h2 className="mb-3 mt-8 text-sm font-bold uppercase tracking-wide text-graphite-600">Commission center</h2>
+      <h2 className="mb-3 mt-8 text-sm font-bold text-graphite-600">Commission center</h2>
       {commission && (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <div className="rounded-card border border-graphite-200 p-4">

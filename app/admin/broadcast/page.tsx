@@ -219,7 +219,7 @@ export default function BroadcastPage() {
       <section className="rounded-card border border-graphite-200 p-4">
         <div className="flex items-center justify-between gap-3"><h2 className="font-bold">Store popup preview</h2><span className="text-xs text-graphite-500">How visitors will see this announcement</span></div>
         <div className="mt-3 rounded-card border border-graphite-100 bg-cloud-50 p-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-ember-700">TTFL Store</p>
+          <p className="text-xs font-semibold text-ember-700">TTFL Store</p>
           <h3 className="mt-1 text-lg font-bold">{title || "Your announcement title"}</h3>
           <p className="mt-2 whitespace-pre-line text-sm leading-6 text-graphite-700">{message || "Your announcement message will appear here."}</p>
           {productReferences.map(product => <div key={product.id} className="mt-3 flex items-center gap-3 rounded-card border border-graphite-200 bg-white p-3">{product.imageUrl ? <img src={product.imageUrl} alt={product.name} className="h-14 w-14 rounded object-cover" /> : <span className="h-14 w-14 rounded bg-cloud-100" />}<span><strong className="block text-sm">{product.name}</strong><span className="text-sm text-graphite-600">₦{product.price.toLocaleString("en-NG")}</span><span className="mt-1 block text-xs font-semibold text-ember-700">View product →</span></span></div>)}

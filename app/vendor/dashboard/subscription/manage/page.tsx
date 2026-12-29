@@ -105,7 +105,7 @@ export default function ManageSubscriptionPage() {
           <Store className="h-5 w-5" />
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-graphite-400">Store subscription</p>
+          <p className="text-xs font-semibold text-graphite-400">Store subscription</p>
           <h1 className="text-2xl font-bold text-graphite-900">{user?.vendorProfile?.storeName ?? "Your store"}</h1>
         </div>
       </div>

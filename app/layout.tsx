@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono } from "next/font/google";
+import "@fontsource-variable/bricolage-grotesque";
+import "@fontsource-variable/hanken-grotesk";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { AdSensePolicyGuard } from "@/components/adsense-policy-guard";
@@ -19,7 +20,6 @@ import { api } from "@/lib/api-client";
 
 const SITE_URL = "https://ttflstore.name.ng";
 const ADSENSE_CLIENT = "ca-pub-2236157159704579";
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap", weight: ["400", "500"] });
 
 export async function generateMetadata(): Promise<Metadata> {
   let campaignLive = false;
@@ -45,7 +45,6 @@ export async function generateMetadata(): Promise<Metadata> {
   category: "shopping",
   creator: "The Tron Forge Limited",
   publisher: "The Tron Forge Limited",
-  icons: { icon: "/ttflstore.jpg", apple: "/ttflstore.jpg" },
   alternates: { canonical: SITE_URL },
   openGraph: { type: "website", siteName: "TTFL Store", title: defaultTitle, description: defaultDescription, url: SITE_URL, locale: "en_NG", images: [{ url: "/ttflstore.jpg", width: 1200, height: 630, alt: "TTFL Store" }] },
   twitter: { card: "summary_large_image", title: defaultTitle, description: defaultDescription, images: ["/ttflstore.jpg"] },
@@ -56,7 +55,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-NG" className={mono.variable}>
+    <html lang="en-NG">
       <body>
         <AdSensePolicyGuard />
         <SiteStructuredData />

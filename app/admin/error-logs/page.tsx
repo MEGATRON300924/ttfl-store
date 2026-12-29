@@ -174,7 +174,7 @@ export default function AdminErrorLogsPage() {
             </div>
           ) : (
             <>
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-600">Error audit</p>
+              <p className="text-xs font-bold text-ember-600">Error audit</p>
               <h2 className="mt-2 break-all font-mono text-lg font-bold text-graphite-900">{selected.referenceCode}</h2>
 
               <button

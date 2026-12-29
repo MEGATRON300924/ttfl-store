@@ -16,7 +16,7 @@ export default function NewProductPage({ searchParams }: { searchParams?: { type
     <div className="shell max-w-3xl py-8">
       <div className="mb-6">
         <Link href="/vendor/dashboard/products" className="mb-4 inline-flex items-center gap-2 text-sm font-medium text-graphite-500 hover:text-ember-600"><ArrowLeft className="h-4 w-4" />Back to products</Link>
-        <p className="text-xs font-semibold uppercase tracking-wide text-ember-600">Vendor listing</p>
+        <p className="text-xs font-semibold text-ember-600">Vendor listing</p>
         <h1 className="mt-1 text-2xl font-bold text-graphite-900 dark:text-white">{selectedType ? "Create " + productTypes.find((item) => item.id === selectedType)?.title.toLowerCase() : "What type of product are you adding?"}</h1>
         <p className="mt-2 text-sm leading-6 text-graphite-500">{selectedType ? "Add the details below. You can review your listing before publishing." : "Choose the listing type that matches where your product is in its selling journey."}</p>
       </div>

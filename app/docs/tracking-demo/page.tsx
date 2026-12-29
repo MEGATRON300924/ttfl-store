@@ -21,7 +21,7 @@ export default function TrackingDemoPage() {
       <div className="mx-auto max-w-5xl">
         <Link href="/docs" className="text-sm font-semibold text-ember-600 hover:text-ember-700">← Back to docs</Link>
         <div className="mt-5">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">Vendor training demo</p>
+          <p className="text-xs font-bold text-ember-600">Vendor training demo</p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-graphite-900 dark:text-white">TTFL Store Tracking Demo</h1>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-graphite-600 dark:text-graphite-400">Use this page to teach a new vendor how the five-checkpoint tracking system works.</p>
         </div>
