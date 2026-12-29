@@ -43,7 +43,7 @@ export default async function NewsPage() {
         <div className="shell py-12 sm:py-16">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-600">The official newsroom</p>
+              <p className="text-xs font-bold text-ember-600">The official newsroom</p>
               <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-graphite-950 sm:text-5xl">News from TTFL Store</h1>
               <p className="mt-4 max-w-2xl text-sm leading-7 text-graphite-600 sm:text-base">Official announcements, shopping campaign dates, marketplace updates and important information from The Tron Forge Limited.</p>
             </div>

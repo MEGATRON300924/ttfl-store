@@ -84,7 +84,7 @@ export default function NotificationsPage() {
       <div className="shell py-8 sm:py-10">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-600">Your updates</p>
+            <p className="text-xs font-bold text-ember-600">Your updates</p>
             <h1 className="mt-1 text-2xl font-bold tracking-tight text-graphite-900 dark:text-white">Notifications</h1>
             <p className="mt-1 text-sm text-graphite-600 dark:text-graphite-400">{unread ? unread + " unread notification" + (unread === 1 ? "" : "s") : "You're all caught up."}</p>
           </div>
@@ -96,7 +96,7 @@ export default function NotificationsPage() {
 
         {browserMessage && <p role="status" className="mt-3 rounded-card border border-graphite-200 bg-white px-4 py-3 text-sm text-graphite-700 dark:border-graphite-700 dark:bg-graphite-900 dark:text-graphite-200">{browserMessage}</p>}
 
-        <div className="mt-6 overflow-hidden rounded-[24px] border border-graphite-200 bg-white shadow-sm dark:border-graphite-800 dark:bg-graphite-900">
+        <div className="mt-6 overflow-hidden rounded-3xl border border-graphite-200 bg-white shadow-sm dark:border-graphite-800 dark:bg-graphite-900">
           {items.length === 0 ? (
             <div className="px-6 py-16 text-center">
               <span className="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-cloud-100 text-graphite-500 dark:bg-graphite-800 dark:text-graphite-300"><Bell className="h-5 w-5" /></span>

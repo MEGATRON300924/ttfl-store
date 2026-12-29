@@ -60,7 +60,7 @@ export default function AccountPage() {
     <div className="shell py-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">TTFL Store</p>
+          <p className="text-xs font-bold text-ember-600">TTFL Store</p>
           <h1 className="mt-1 text-xl font-bold text-graphite-900">{user ? `Hi, ${user.firstName}` : "My account"}</h1>
         </div>
         <div className="flex items-center gap-2">
@@ -105,13 +105,13 @@ export default function AccountPage() {
           <Link href="/rewards" className="text-sm font-semibold text-ember-600 hover:text-ember-700">View rewards</Link>
         </div>
         <div className="mt-4 flex flex-wrap items-end justify-between gap-4 rounded-card bg-cloud-100 p-4">
-          <div><p className="text-xs font-bold uppercase tracking-wide text-graphite-500">Available points</p><p className="mt-1 font-mono text-2xl font-bold text-graphite-900">{rewardPoints.toLocaleString()}</p></div>
+          <div><p className="text-xs font-bold text-graphite-500">Available points</p><p className="mt-1 font-mono text-2xl font-bold text-graphite-900">{rewardPoints.toLocaleString()}</p></div>
           <div className="text-right"><p className="text-xs text-graphite-500">Current level</p><p className="mt-1 flex items-center justify-end gap-1.5 text-sm font-bold text-graphite-900"><Sparkles className="h-4 w-4 text-gold-600" />{rewardLevel}</p></div>
         </div>
       </section>
 
       <section className="mt-6">
-        <h2 className="text-sm font-bold uppercase tracking-wide text-graphite-600">Quick actions</h2>
+        <h2 className="text-sm font-bold text-graphite-600">Quick actions</h2>
         <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           <Link href="/orders/track" className="flex items-center gap-3 rounded-card border border-graphite-200 p-3 text-sm font-semibold text-graphite-800 hover:bg-cloud-100"><Truck className="h-4 w-4 text-ember-600" />Track an order</Link>
           <Link href="/sell" className="flex items-center gap-3 rounded-card border border-graphite-200 p-3 text-sm font-semibold text-graphite-800 hover:bg-cloud-100"><Store className="h-4 w-4 text-ember-600" />Start selling</Link>
@@ -124,7 +124,7 @@ export default function AccountPage() {
       <AddressBook />
       <MyWaitlistSection />
 
-      <h2 className="mb-3 mt-8 text-sm font-bold uppercase tracking-wide text-graphite-600">Recent orders</h2>
+      <h2 className="mb-3 mt-8 text-sm font-bold text-graphite-600">Recent orders</h2>
       {orders === null ? (
         <p className="text-sm text-graphite-600">Loading orders…</p>
       ) : orders.length === 0 ? (
@@ -186,7 +186,7 @@ function VendorAccountPage({ user, orders, onLogout }: { user: NonNullable<Retur
             <Store className="h-8 w-8" />
           </div>
           <div className="min-w-0">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">TTFL Store</p>
+            <p className="text-xs font-bold text-ember-600">TTFL Store</p>
             <h1 className="mt-1 truncate text-2xl font-extrabold tracking-tight text-graphite-900 sm:text-3xl">{user.vendorProfile?.storeName ?? "Your Store"}</h1>
             <p className="mt-1 text-sm text-graphite-600">Vendor account</p>
           </div>
@@ -215,7 +215,7 @@ function VendorAccountPage({ user, orders, onLogout }: { user: NonNullable<Retur
       </div>
 
       <section className="mt-8 rounded-card border border-graphite-200 bg-white p-5">
-        <h2 className="text-sm font-bold uppercase tracking-wide text-graphite-600">Vendor account</h2>
+        <h2 className="text-sm font-bold text-graphite-600">Vendor account</h2>
         <div className="mt-3 grid gap-2 text-sm text-graphite-700 sm:grid-cols-2">
           <p><span className="font-semibold text-graphite-900">Email:</span> {user.email}</p>
           <p><span className="font-semibold text-graphite-900">Store status:</span> {user.vendorProfile?.status ?? "—"}</p>
@@ -241,7 +241,7 @@ function AddressBook() {
   useEffect(() => { void load(); }, []);
   async function remove(id: string) { if (!confirm("Remove this address?")) return; await api.delete(`/api/addresses/${id}`); await load(); }
   async function setDefault(id: string) { await api.patch(`/api/addresses/${id}`, { isDefault: true }); await load(); }
-  return <section className="mt-6"><div className="flex items-center justify-between"><h2 className="text-sm font-bold uppercase tracking-wide text-graphite-600">Shipping addresses</h2><button onClick={() => setShowForm((s) => !s)} className="flex items-center gap-1 text-sm font-medium text-ember-600 hover:text-ember-700"><Plus className="h-4 w-4" />{showForm ? "Cancel" : "Add address"}</button></div>{showForm && <AddressForm onSaved={() => { setShowForm(false); void load(); }} />}<div className="mt-3 flex flex-col gap-2">{addresses === null ? <p className="text-sm text-graphite-600">Loading…</p> : addresses.length === 0 ? <p className="text-sm text-graphite-600">No saved addresses yet.</p> : addresses.map((a) => <div key={a.id} className="flex items-start justify-between gap-3 rounded-card border border-graphite-200 p-3"><div className="flex gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-graphite-400" /><div><p className="flex items-center gap-2 text-sm font-medium text-graphite-900">{a.label}{a.isDefault && <span className="rounded-tag bg-verified-100 px-1.5 py-0.5 text-[10px] font-semibold text-verified-700">DEFAULT</span>}</p><p className="text-xs text-graphite-600">{a.line1}{a.line2 ? `, ${a.line2}` : ""}, {a.city}, {a.state}{a.digitalPostcode ? `, ${a.digitalPostcode}` : ""}, {a.country}</p></div></div><div className="flex shrink-0 gap-2">{!a.isDefault && <button onClick={() => setDefault(a.id)} className="text-xs font-medium text-graphite-600 hover:text-graphite-900">Set default</button>}<button onClick={() => remove(a.id)} className="text-graphite-400 hover:text-ember-600" aria-label="Delete address"><Trash2 className="h-4 w-4" /></button></div></div>)}</div></section>;
+  return <section className="mt-6"><div className="flex items-center justify-between"><h2 className="text-sm font-bold text-graphite-600">Shipping addresses</h2><button onClick={() => setShowForm((s) => !s)} className="flex items-center gap-1 text-sm font-medium text-ember-600 hover:text-ember-700"><Plus className="h-4 w-4" />{showForm ? "Cancel" : "Add address"}</button></div>{showForm && <AddressForm onSaved={() => { setShowForm(false); void load(); }} />}<div className="mt-3 flex flex-col gap-2">{addresses === null ? <p className="text-sm text-graphite-600">Loading…</p> : addresses.length === 0 ? <p className="text-sm text-graphite-600">No saved addresses yet.</p> : addresses.map((a) => <div key={a.id} className="flex items-start justify-between gap-3 rounded-card border border-graphite-200 p-3"><div className="flex gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-graphite-400" /><div><p className="flex items-center gap-2 text-sm font-medium text-graphite-900">{a.label}{a.isDefault && <span className="rounded-tag bg-verified-100 px-1.5 py-0.5 text-[10px] font-semibold text-verified-700">DEFAULT</span>}</p><p className="text-xs text-graphite-600">{a.line1}{a.line2 ? `, ${a.line2}` : ""}, {a.city}, {a.state}{a.digitalPostcode ? `, ${a.digitalPostcode}` : ""}, {a.country}</p></div></div><div className="flex shrink-0 gap-2">{!a.isDefault && <button onClick={() => setDefault(a.id)} className="text-xs font-medium text-graphite-600 hover:text-graphite-900">Set default</button>}<button onClick={() => remove(a.id)} className="text-graphite-400 hover:text-ember-600" aria-label="Delete address"><Trash2 className="h-4 w-4" /></button></div></div>)}</div></section>;
 }
 
 function AddressForm({ onSaved }: { onSaved: () => void }) {

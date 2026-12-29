@@ -51,7 +51,7 @@ export function BlackFridayCountdown() {
           {units.map((unit) => (
             <div key={unit.label} className="rounded-xl border border-white/10 bg-black/25 px-1 py-3 text-center sm:px-3 sm:py-4">
               <div className="text-2xl font-extrabold tabular-nums tracking-tight text-white sm:text-4xl">{String(unit.value).padStart(2, "0")}</div>
-              <div className="mt-1 text-[10px] font-bold uppercase tracking-wider text-graphite-300 sm:text-xs">{unit.label}</div>
+              <div className="mt-1 text-[10px] font-bold text-graphite-300 sm:text-xs">{unit.label}</div>
             </div>
           ))}
         </div>

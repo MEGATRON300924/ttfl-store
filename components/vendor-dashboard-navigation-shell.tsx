@@ -66,12 +66,12 @@ export default function VendorDashboardNavigationShell({ children }: { children:
   if (pathname === "/vendor/dashboard") return <>{children}</>;
 
   return (
-    <main className="min-h-screen bg-cloud-50 dark:bg-[#0b0d10]">
+    <main className="min-h-screen bg-cloud-50 dark:bg-graphite-950">
       <header className="sticky top-0 z-40 border-b border-graphite-200 bg-white/95 backdrop-blur dark:border-graphite-800 dark:bg-graphite-950/95">
         <div className="flex h-16 items-center gap-3 px-4 sm:px-6 lg:px-8">
           <button className="btn-secondary !px-2.5 lg:hidden" onClick={() => setMobileOpen(true)} aria-label="Open menu"><Menu size={19}/></button>
           <Link href="/" className="flex items-center gap-2 font-bold text-graphite-950 dark:text-white">
-            <span className="grid h-9 w-9 place-items-center rounded-xl bg-ember-600 text-white"><Store className="h-5 w-5"/></span>
+            <img src="/logo-mark.png" alt="" className="h-8 w-auto dark:invert"/>
             <span>TTFL Store</span>
             <span className="hidden border-l border-graphite-200 pl-3 text-sm font-semibold text-graphite-500 sm:block">Vendor dashboard</span>
           </Link>
@@ -82,32 +82,12 @@ export default function VendorDashboardNavigationShell({ children }: { children:
         </div>
       </header>
 
-      <div className="border-b border-graphite-200 bg-white dark:border-graphite-800 dark:bg-graphite-950">
-        <div className="flex gap-2 overflow-x-auto px-4 py-2.5 sm:px-6 lg:px-8">
-          {[
-            ["/services", "Services"],
-            ["/categories/phones-tablets", "Phones & Tablets"],
-            ["/categories/electronics", "Electronics"],
-            ["/categories/fashion", "Fashion"],
-            ["/categories/home-living", "Home & Living"],
-            ["/categories/beauty-health", "Beauty & Health"],
-            ["/categories/vehicles", "Vehicles"],
-            ["/categories/gaming", "Gaming"],
-            ["/categories/services", "Services"],
-          ].map(([href, title]) => (
-            <Link key={href} href={href} className="inline-flex shrink-0 items-center rounded-full border border-graphite-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-graphite-700 transition hover:border-ember-300 hover:bg-ember-50 hover:text-ember-700 dark:border-graphite-700 dark:bg-graphite-900 dark:text-graphite-200 dark:hover:border-ember-500/50 dark:hover:bg-ember-950/20">
-              {title}
-            </Link>
-          ))}
-        </div>
-      </div>
-
       <div className="flex min-h-[calc(100vh-4rem)]">
         {mobileOpen && <button className="fixed inset-0 z-40 bg-black/30 lg:hidden" onClick={() => setMobileOpen(false)} aria-label="Close menu"/>}
         <aside className={`fixed inset-y-0 left-0 z-50 mt-16 flex w-72 flex-col border-r border-graphite-200 bg-white p-4 transition-transform dark:border-graphite-800 dark:bg-graphite-950 lg:sticky lg:top-16 lg:z-0 lg:mt-0 lg:h-[calc(100vh-4rem)] lg:translate-x-0 ${mobileOpen ? "translate-x-0" : "-translate-x-full"}`}>
           <div className="mb-4 flex shrink-0 items-center justify-between lg:hidden"><strong>Menu</strong><button onClick={() => setMobileOpen(false)} aria-label="Close menu"><X/></button></div>
           <div className="mb-4 shrink-0 rounded-2xl border border-graphite-200 bg-cloud-50 p-3 dark:border-graphite-800 dark:bg-graphite-900">
-            <p className="text-[10px] font-bold uppercase tracking-[.16em] text-ember-600">Your store</p>
+            <p className="text-[10px] font-bold text-ember-600">Your store</p>
             <p className="mt-1 truncate font-bold text-graphite-900 dark:text-white">{user?.vendorProfile?.storeName || "TTFL Store"}</p>
             <p className="mt-1 truncate text-xs text-graphite-500">{user?.vendorProfile?.location || "Nigeria"}</p>
             <span className="mt-3 inline-flex rounded-full bg-verified-100 px-2 py-1 text-[11px] font-semibold text-verified-700">{user?.vendorProfile?.status === "APPROVED" ? "Active" : user?.vendorProfile?.status || "Pending"}</span>
@@ -116,12 +96,12 @@ export default function VendorDashboardNavigationShell({ children }: { children:
             <nav className="space-y-5">
               {NAV_GROUPS.map(group => (
                 <div key={group.label}>
-                  <p className="mb-1.5 px-3 text-[10px] font-bold uppercase tracking-[.16em] text-graphite-400">{group.label}</p>
+                  <p className="mb-1.5 px-3 text-[10px] font-bold text-graphite-400">{group.label}</p>
                   <div className="space-y-0.5">
                     {group.items.filter(item => !("ownerOnly" in item) || !item.ownerOnly || membership?.isOwner).map(item => {
                       const Icon = item.icon;
                       const active = isActive(pathname, item.href);
-                      return <Link key={item.href} href={item.href} onClick={() => setMobileOpen(false)} className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold transition ${active ? "bg-ember-100 text-ember-700 dark:bg-ember-950/30 dark:text-ember-300" : "text-graphite-600 hover:bg-cloud-100 hover:text-graphite-900 dark:text-graphite-300 dark:hover:bg-graphite-900 dark:hover:text-white"}`}><Icon size={16}/><span>{item.title}</span></Link>;
+                      return <Link key={item.href} href={item.href} onClick={() => setMobileOpen(false)} className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold transition ${active ? "bg-danfo text-ink" : "text-graphite-600 hover:bg-cloud-100 hover:text-graphite-900 dark:text-graphite-300 dark:hover:bg-graphite-900 dark:hover:text-white"}`}><Icon size={16}/><span>{item.title}</span></Link>;
                     })}
                   </div>
                 </div>

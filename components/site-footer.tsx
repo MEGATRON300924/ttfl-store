@@ -12,7 +12,7 @@ const columns = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-graphite-200 bg-graphite-950 text-graphite-200">
+    <footer className="mt-10 border-t-[10px] border-danfo bg-graphite-950 text-graphite-200">
       <div className="shell py-6">
         <AdsterraSlot id="ttfl-adsterra-footer" adKey="4938b3df5ce60212bb86fe65c719a6ab" width={300} height={250} className="mx-auto w-full max-w-[300px]" />
       </div>
@@ -25,7 +25,7 @@ export function SiteFooter() {
         </div>
         {columns.map((col) => (
           <div key={col.title}>
-            <h3 className="text-[13px] font-semibold uppercase tracking-wide text-graphite-200">{col.title}</h3>
+            <h3 className="text-[13px] font-semibold text-graphite-200">{col.title}</h3>
             <ul className="mt-4 flex flex-col gap-2.5 text-sm text-graphite-400">
               {col.links.map((l) => (
                 <li key={`${col.title}-${l.href}-${l.label}`}>

@@ -79,7 +79,7 @@ export default function AdminNewsPage() {
   return (
     <div className="shell max-w-6xl py-8 sm:py-10">
       <div className="flex flex-wrap items-start justify-between gap-4">
-        <div><p className="text-xs font-bold uppercase tracking-[0.15em] text-ember-600">Publishing</p><h1 className="mt-2 text-3xl font-extrabold text-graphite-950">News articles</h1><p className="mt-2 max-w-2xl text-sm leading-6 text-graphite-600">Publish official announcements, campaign dates and marketplace updates. Published articles are visible publicly and included in search discovery.</p></div>
+        <div><p className="text-xs font-bold text-ember-600">Publishing</p><h1 className="mt-2 text-3xl font-extrabold text-graphite-950">News articles</h1><p className="mt-2 max-w-2xl text-sm leading-6 text-graphite-600">Publish official announcements, campaign dates and marketplace updates. Published articles are visible publicly and included in search discovery.</p></div>
         <a href="/news" target="_blank" rel="noreferrer" className="text-sm font-semibold text-graphite-700 underline">View public News page</a>
       </div>
 

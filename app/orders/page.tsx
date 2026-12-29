@@ -57,7 +57,7 @@ export default function OrdersPage() {
             <ArrowLeft className="h-4 w-4" />
             Back to account
           </Link>
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">TTFL Store</p>
+          <p className="text-xs font-bold text-ember-600">TTFL Store</p>
           <h1 className="mt-1 text-2xl font-bold text-graphite-900">My orders</h1>
           <p className="mt-1 text-sm text-graphite-500">
             View your purchases, payment status, and delivery progress.

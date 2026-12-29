@@ -210,7 +210,7 @@ export default async function ShopPage({
       {/* Header */}
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-ember-600">
+          <p className="text-xs font-semibold text-ember-600">
             TTFL Store
           </p>
 

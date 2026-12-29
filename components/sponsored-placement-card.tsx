@@ -50,7 +50,7 @@ export function SponsoredPlacementCard({ campaign, recordDestinationView = false
       <span className="min-w-0 flex-1">
         <span className="flex items-center gap-1.5"><span className="truncate font-semibold">{title || campaign.storeName}</span></span>
         <span className="mt-0.5 flex items-center gap-1 text-xs text-graphite-500">{campaign.storeName}{campaign.storeVerified && <BadgeCheck className="h-3.5 w-3.5 text-verified-600" />}</span>
-        <span className="mt-1 flex items-center gap-1 text-[11px] font-bold uppercase tracking-wide text-ember-600"><Megaphone className="h-3 w-3" /> Sponsored</span>
+        <span className="mt-1 flex items-center gap-1 text-[11px] font-bold text-ember-600"><Megaphone className="h-3 w-3" /> Sponsored</span>
       </span>
       <ArrowRight className="h-4 w-4 shrink-0 text-graphite-400 transition group-hover:translate-x-1" />
     </Link>

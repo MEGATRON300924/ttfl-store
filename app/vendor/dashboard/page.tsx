@@ -196,7 +196,7 @@ export default function VendorDashboardPage() {
         <aside className={`fixed inset-y-0 left-0 z-50 mt-16 flex w-72 flex-col border-r border-graphite-200 bg-white p-4 transition-transform dark:border-graphite-800 dark:bg-graphite-950 lg:sticky lg:top-16 lg:z-0 lg:mt-0 lg:h-[calc(100vh-4rem)] lg:translate-x-0 ${mobileOpen ? "translate-x-0" : "-translate-x-full"}`}>
           <div className="mb-4 flex shrink-0 items-center justify-between lg:hidden"><strong>Menu</strong><button onClick={() => setMobileOpen(false)} aria-label="Close menu"><X/></button></div>
           <div className="mb-4 shrink-0 rounded-2xl border border-graphite-200 bg-cloud-50 p-3 dark:border-graphite-800 dark:bg-graphite-900">
-            <p className="text-[10px] font-bold uppercase tracking-[.16em] text-ember-600">Your store</p>
+            <p className="text-[10px] font-bold text-ember-600">Your store</p>
             <p className="mt-1 truncate font-bold text-graphite-900 dark:text-white">{user.vendorProfile?.storeName || "TTFL Store"}</p>
             <p className="mt-1 truncate text-xs text-graphite-500">{user.vendorProfile?.location || "Nigeria"}</p>
             <span className="mt-3 inline-flex rounded-full bg-verified-100 px-2 py-1 text-[11px] font-semibold text-verified-700">{user.vendorProfile?.status === "APPROVED" ? "Active" : user.vendorProfile?.status || "Pending"}</span>
@@ -206,7 +206,7 @@ export default function VendorDashboardPage() {
             <nav className="space-y-5">
               {NAV_GROUPS.map(group => (
                 <div key={group.label}>
-                  <p className="mb-1.5 px-3 text-[10px] font-bold uppercase tracking-[.16em] text-graphite-400">{group.label}</p>
+                  <p className="mb-1.5 px-3 text-[10px] font-bold text-graphite-400">{group.label}</p>
                   <div className="space-y-0.5">
                     {group.items.filter(item => !("ownerOnly" in item) || !item.ownerOnly || membership?.isOwner).map(item => {
                       const Icon = item.icon;
@@ -252,7 +252,7 @@ export default function VendorDashboardPage() {
 
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <p className="text-xs font-bold uppercase tracking-[.16em] text-ember-600">Seller workspace</p>
+                <p className="text-xs font-bold text-ember-600">Seller workspace</p>
                 <h1 className="mt-1 text-3xl font-bold tracking-tight text-graphite-950 dark:text-white">Welcome back 👋</h1>
                 <p className="mt-2 text-sm text-graphite-600 dark:text-graphite-400">Run your TTFL Store business from one place.</p>
               </div>
@@ -262,7 +262,7 @@ export default function VendorDashboardPage() {
               </div>
             </div>
 
-            {vendorRewards.some(r => r.status === "CLAIMED") && <div className="mb-6 rounded-2xl border border-ember-200 bg-ember-50 p-5 dark:border-ember-500/30 dark:bg-ember-950/20"><div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"><div><p className="text-xs font-bold uppercase tracking-[.16em] text-ember-700">Saved vendor perk</p><h2 className="mt-1 text-lg font-bold text-graphite-950 dark:text-white">{vendorRewards.find(r => r.status === "CLAIMED")?.rewardMonths} month {vendorRewards.find(r => r.status === "CLAIMED")?.rewardTier} Vendor Plan</h2><p className="mt-1 text-sm text-graphite-600 dark:text-graphite-300">Invited by {vendorRewards.find(r => r.status === "CLAIMED")?.affiliateDisplayName || "a TTFL affiliate"}. Your reward is saved and ready to apply.</p></div><button disabled={redeemingReward} onClick={async()=>{setRedeemingReward(true);setRewardError("");try{await api.post("/api/affiliates/vendor-reward/redeem");setVendorRewards(vendorRewards.map(r=>r.status==="CLAIMED"?{...r,status:"REDEEMED"}:r));}catch(e){setRewardError(e instanceof ApiError?e.message:"Unable to apply your vendor reward.");}finally{setRedeemingReward(false);}}} className="shrink-0 rounded-xl bg-ember-600 px-5 py-3 text-sm font-bold text-white disabled:opacity-60">{redeemingReward?"Applying…":"Apply reward"}</button></div>{rewardError&&<p className="mt-3 text-xs font-semibold text-ember-700">{rewardError}</p>}</div>}
+            {vendorRewards.some(r => r.status === "CLAIMED") && <div className="mb-6 rounded-2xl border border-ember-200 bg-ember-50 p-5 dark:border-ember-500/30 dark:bg-ember-950/20"><div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"><div><p className="text-xs font-bold text-ember-700">Saved vendor perk</p><h2 className="mt-1 text-lg font-bold text-graphite-950 dark:text-white">{vendorRewards.find(r => r.status === "CLAIMED")?.rewardMonths} month {vendorRewards.find(r => r.status === "CLAIMED")?.rewardTier} Vendor Plan</h2><p className="mt-1 text-sm text-graphite-600 dark:text-graphite-300">Invited by {vendorRewards.find(r => r.status === "CLAIMED")?.affiliateDisplayName || "a TTFL affiliate"}. Your reward is saved and ready to apply.</p></div><button disabled={redeemingReward} onClick={async()=>{setRedeemingReward(true);setRewardError("");try{await api.post("/api/affiliates/vendor-reward/redeem");setVendorRewards(vendorRewards.map(r=>r.status==="CLAIMED"?{...r,status:"REDEEMED"}:r));}catch(e){setRewardError(e instanceof ApiError?e.message:"Unable to apply your vendor reward.");}finally{setRedeemingReward(false);}}} className="shrink-0 rounded-xl bg-ember-600 px-5 py-3 text-sm font-bold text-white disabled:opacity-60">{redeemingReward?"Applying…":"Apply reward"}</button></div>{rewardError&&<p className="mt-3 text-xs font-semibold text-ember-700">{rewardError}</p>}</div>}
             <div className="mt-7 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
               <StatCard icon={Package} label="Products" value={growth?.productCount ?? 0} href="/vendor/dashboard/products"/>
               <StatCard icon={BarChart3} label="Product views" value={growth?.viewCount ?? 0} href="/vendor/dashboard/analytics"/>
@@ -330,7 +330,7 @@ export default function VendorDashboardPage() {
 
             <div className="mt-7 rounded-2xl border border-graphite-200 bg-white p-5 dark:border-graphite-800 dark:bg-graphite-900">
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                <div><p className="text-xs font-bold uppercase tracking-[.16em] text-ember-600">Store identity</p><p className="mt-1 text-sm text-graphite-500">Use your Store ID when asking Max AI to analyze your store.</p><div className="mt-2 flex items-center gap-2"><code className="rounded-lg bg-cloud-100 px-3 py-2 font-mono text-sm font-bold dark:bg-graphite-950 dark:text-white">{user.vendorProfile?.id}</code><button type="button" onClick={() => user.vendorProfile?.id && void navigator.clipboard?.writeText(user.vendorProfile.id)} className="inline-flex items-center gap-1.5 rounded-lg border border-graphite-200 px-3 py-2 text-xs font-semibold dark:border-graphite-700 dark:text-white"><Copy size={14}/> Copy</button></div></div>
+                <div><p className="text-xs font-bold text-ember-600">Store identity</p><p className="mt-1 text-sm text-graphite-500">Use your Store ID when asking Max AI to analyze your store.</p><div className="mt-2 flex items-center gap-2"><code className="rounded-lg bg-cloud-100 px-3 py-2 font-mono text-sm font-bold dark:bg-graphite-950 dark:text-white">{user.vendorProfile?.id}</code><button type="button" onClick={() => user.vendorProfile?.id && void navigator.clipboard?.writeText(user.vendorProfile.id)} className="inline-flex items-center gap-1.5 rounded-lg border border-graphite-200 px-3 py-2 text-xs font-semibold dark:border-graphite-700 dark:text-white"><Copy size={14}/> Copy</button></div></div>
                 <Link href="/vendor/dashboard/max-ai" className="btn-secondary"><Bot size={16}/> Max AI Analytics</Link>
               </div>
             </div>
@@ -360,7 +360,7 @@ function StatCard({ icon: Icon, label, value, href }: { icon: typeof Package; la
 }
 
 function Metric({ label, value }: { label: string; value: number }) {
-  return <div className="rounded-2xl border border-graphite-200 bg-white p-4 dark:border-graphite-800 dark:bg-graphite-900"><p className="text-xs font-semibold uppercase tracking-wide text-graphite-400">{label}</p><strong className="mt-2 block text-xl text-graphite-950 dark:text-white">{value.toLocaleString()}</strong></div>;
+  return <div className="rounded-2xl border border-graphite-200 bg-white p-4 dark:border-graphite-800 dark:bg-graphite-900"><p className="text-xs font-semibold text-graphite-400">{label}</p><strong className="mt-2 block text-xl text-graphite-950 dark:text-white">{value.toLocaleString()}</strong></div>;
 }
 
 function QuickAction({ href, icon: Icon, title, primary = false }: { href: string; icon: typeof Plus; title: string; primary?: boolean }) {

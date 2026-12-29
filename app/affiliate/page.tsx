@@ -41,7 +41,7 @@ export default function AffiliatePage() {
     <div className="shell py-10 sm:py-14">
       <section className="rounded-card border border-graphite-200 bg-white p-7 sm:p-10">
         <div className="max-w-3xl">
-          <span className="inline-flex rounded-[4px] bg-ember-100 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-ember-700">TTFL Store Affiliate Program</span>
+          <span className="inline-flex rounded-[4px] bg-ember-100 px-2.5 py-1 text-xs font-bold text-ember-700">TTFL Store Affiliate Program</span>
           <h1 className="mt-4 text-3xl font-bold tracking-tight text-graphite-900 sm:text-5xl">Share TTFL Store. Earn when people buy.</h1>
           <p className="mt-4 max-w-2xl text-base leading-7 text-graphite-600 sm:text-lg">Get your personal referral link, share it with your audience, and earn a commission on qualifying paid orders.</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">

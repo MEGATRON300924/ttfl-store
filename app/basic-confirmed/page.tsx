@@ -27,7 +27,7 @@ export default function BasicConfirmedPage() {
             <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full border border-white/30 bg-white/15 shadow-inner">
               <CheckCircle2 className="h-9 w-9" strokeWidth={2.2} aria-hidden="true" />
             </div>
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-emerald-50">Basic Advertising Plan</p>
+            <p className="text-xs font-bold text-emerald-50">Basic Advertising Plan</p>
             <h1 className="mx-auto mt-3 max-w-lg text-3xl font-extrabold tracking-tight sm:text-4xl">Thank you for your payment!</h1>
             <p className="mx-auto mt-4 max-w-md text-sm leading-6 text-emerald-50 sm:text-base">
               Thank you for choosing The Tron Forge Limited for your advertising. You’re one step closer to getting your campaign started.

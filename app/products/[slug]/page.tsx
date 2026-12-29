@@ -650,7 +650,7 @@ export default async function ProductPage({ params }: { params: { slug: string }
                 <h2 className="text-lg font-bold text-graphite-900">Sponsored for {product.category.name}</h2>
                 <p className="text-xs text-graphite-500">Relevant paid placements from TTFL vendors.</p>
               </div>
-              <span className="text-[11px] font-semibold uppercase tracking-wide text-ember-600">Paid placement</span>
+              <span className="text-[11px] font-semibold text-ember-600">Paid placement</span>
             </div>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {sponsoredRelevant.map((c) => (
@@ -699,7 +699,7 @@ export default async function ProductPage({ params }: { params: { slug: string }
           <section className="mt-12 border-t border-graphite-200 pt-8 dark:border-graphite-700">
             <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-wide text-ember-600">
+                <p className="text-xs font-semibold text-ember-600">
                   More from {product.category.name}
                 </p>
                 <h2 className="mt-1 text-xl font-bold text-graphite-900 dark:text-white">

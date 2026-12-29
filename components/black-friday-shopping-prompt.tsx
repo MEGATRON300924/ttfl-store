@@ -26,7 +26,7 @@ export function BlackFridayShoppingPrompt({ product }: { product: { name: string
       <div className="flex items-start gap-3">
         <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-graphite-950 text-white dark:bg-white dark:text-graphite-950"><Flame className="h-5 w-5" /></span>
         <div className="min-w-0 flex-1">
-          <p className="text-[10px] font-extrabold uppercase tracking-[0.14em] text-graphite-500 dark:text-graphite-400">Picked from Black Friday Specials</p>
+          <p className="text-[10px] font-extrabold text-graphite-500 dark:text-graphite-400">Picked from Black Friday Specials</p>
           <p className="mt-1 line-clamp-1 text-sm font-extrabold text-graphite-950 dark:text-white">{product.name}</p>
           <p className="mt-1 text-xs text-graphite-500 dark:text-graphite-400">From {product.vendor}</p>
           <div className="mt-2 flex items-baseline gap-2"><span className="text-sm font-extrabold text-graphite-950 dark:text-white">₦{Number(product.price).toLocaleString("en-NG")}</span>{product.previousPrice && <span className="text-xs text-graphite-400 line-through">₦{Number(product.previousPrice).toLocaleString("en-NG")}</span>}</div>

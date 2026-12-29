@@ -38,8 +38,8 @@ export default function TrackingVehicleAvatar({
   const vehicle = VEHICLE_ASSETS[type || "car"] ?? VEHICLE_ASSETS.car;
   const sizes = {
     sm: { shell: "h-12 w-14 rounded-2xl", image: "h-10 w-12", label: "text-[8px]" },
-    md: { shell: "h-16 w-20 rounded-[20px]", image: "h-14 w-[68px]", label: "text-[9px]" },
-    lg: { shell: "h-20 w-28 rounded-[24px]", image: "h-[72px] w-24", label: "text-[10px]" },
+    md: { shell: "h-16 w-20 rounded-3xl", image: "h-14 w-[68px]", label: "text-[9px]" },
+    lg: { shell: "h-20 w-28 rounded-3xl", image: "h-[72px] w-24", label: "text-[10px]" },
   }[size];
 
   return (
@@ -54,7 +54,7 @@ export default function TrackingVehicleAvatar({
         <source media="(prefers-color-scheme: dark)" srcSet={vehicle.dark} />
         <img src={vehicle.light} alt="" className={`${sizes.image} object-contain drop-shadow-[0_5px_6px_rgba(15,23,42,.18)] dark:drop-shadow-[0_5px_8px_rgba(0,0,0,.45)]`} />
       </picture>}
-      <span className={`absolute bottom-1 left-1/2 z-20 -translate-x-1/2 font-bold uppercase tracking-[.16em] text-graphite-500 dark:text-graphite-400 ${sizes.label}`}>
+      <span className={`absolute bottom-1 left-1/2 z-20 -translate-x-1/2 font-bold text-graphite-500 dark:text-graphite-400 ${sizes.label}`}>
         {vehicle.label}
       </span>
     </div>

@@ -104,7 +104,7 @@ export function SearchAutocomplete({ mobile = false }: { mobile?: boolean }) {
         <div id="ttfl-search-suggestions" role="listbox" className="absolute left-0 right-0 top-[calc(100%+8px)] z-50 max-h-[70vh] overflow-auto rounded-card border border-graphite-200 bg-white shadow-xl dark:border-graphite-700 dark:bg-graphite-950">
           {suggestions.length > 0 && (
             <div className="border-b border-graphite-100 p-2 dark:border-graphite-800">
-              <p className="px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-graphite-400">Suggestions</p>
+              <p className="px-2 py-1 text-[11px] font-semibold text-graphite-400">Suggestions</p>
               {suggestions.map((suggestion) => (
                 <button key={suggestion} type="button" onMouseDown={(event) => event.preventDefault()} onClick={() => submit(suggestion)} className="flex w-full items-center gap-3 rounded-lg px-2 py-2.5 text-left hover:bg-cloud-50 dark:hover:bg-graphite-900">
                   <Search className="h-4 w-4 shrink-0 text-graphite-400" />
@@ -124,7 +124,7 @@ export function SearchAutocomplete({ mobile = false }: { mobile?: boolean }) {
 
           {query.trim().length >= 2 && !loading && categories.length > 0 && (
             <div className="border-b border-graphite-100 p-2 dark:border-graphite-800">
-              <p className="px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-graphite-400">Categories</p>
+              <p className="px-2 py-1 text-[11px] font-semibold text-graphite-400">Categories</p>
               {categories.map((category) => (
                 <button key={category.id} type="button" onClick={() => { setOpen(false); router.push(`/categories/${category.slug}`); }} className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-cloud-50 dark:hover:bg-graphite-900">
                   <Tag className="h-4 w-4 text-ember-600" /><span className="text-sm font-medium">{category.name}</span>
@@ -135,7 +135,7 @@ export function SearchAutocomplete({ mobile = false }: { mobile?: boolean }) {
 
           {query.trim().length >= 2 && !loading && stores.length > 0 && (
             <div className="border-b border-graphite-100 p-2 dark:border-graphite-800">
-              <p className="px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-graphite-400">Stores</p>
+              <p className="px-2 py-1 text-[11px] font-semibold text-graphite-400">Stores</p>
               {stores.map((store) => (
                 <button key={store.id} type="button" onClick={() => { setOpen(false); router.push(`/store/${store.customUrl?.trim() || store.slug}`); }} className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-cloud-50 dark:hover:bg-graphite-900">
                   <span className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full border border-graphite-200 bg-cloud-100 dark:border-graphite-700 dark:bg-graphite-800">
@@ -152,7 +152,7 @@ export function SearchAutocomplete({ mobile = false }: { mobile?: boolean }) {
 
           {query.trim().length >= 2 && !loading && services.length > 0 && (
             <div className="border-b border-graphite-100 p-2 dark:border-graphite-800">
-              <p className="px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-graphite-400">Services</p>
+              <p className="px-2 py-1 text-[11px] font-semibold text-graphite-400">Services</p>
               {services.map((service) => (
                 <button key={service.id} type="button" onClick={() => { setOpen(false); router.push(`/services/${service.slug}`); }} className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-cloud-50 dark:hover:bg-graphite-900">
                   <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-cloud-100 dark:bg-graphite-800"><Wrench className="h-4 w-4 text-ember-600" /></span>
@@ -164,7 +164,7 @@ export function SearchAutocomplete({ mobile = false }: { mobile?: boolean }) {
 
           {query.trim().length >= 2 && !loading && products.length > 0 && (
             <div className="p-2">
-              <p className="px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-graphite-400">Products</p>
+              <p className="px-2 py-1 text-[11px] font-semibold text-graphite-400">Products</p>
               {products.map((product) => (
                 <button key={product.id} type="button" onClick={() => { setOpen(false); router.push(`/products/${product.slug}`); }} className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-cloud-50 dark:hover:bg-graphite-900">
                   <span className="h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-cloud-100 dark:bg-graphite-800">{product.images[0]?.url && <img src={product.images[0].url} alt="" className="h-full w-full object-cover" />}</span>

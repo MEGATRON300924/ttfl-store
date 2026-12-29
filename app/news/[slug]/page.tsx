@@ -78,7 +78,7 @@ export default async function NewsArticlePage({ params }: { params: { slug: stri
       <div className="shell max-w-4xl py-8 sm:py-12">
         <Link href="/news" className="inline-flex items-center gap-2 text-sm font-semibold text-graphite-600 hover:text-graphite-950"><ArrowLeft className="h-4 w-4" /> All news</Link>
         <header className="mt-8">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-ember-600">TTFL Store News</p>
+          <p className="text-xs font-bold text-ember-600">TTFL Store News</p>
           <h1 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-graphite-950 sm:text-5xl">{article.title}</h1>
           <p className="mt-5 text-base leading-7 text-graphite-600 sm:text-lg">{article.excerpt}</p>
           <p className="mt-5 inline-flex items-center gap-2 text-sm text-graphite-500"><CalendarDays className="h-4 w-4" /> Published {formatDate(publishedAt)} · The Tron Forge Limited</p>

@@ -66,7 +66,7 @@ export default function MaxAiAnalyticsPage() {
     <div className="shell py-8">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">MAX AI · Vendor Intelligence</p>
+          <p className="text-xs font-bold text-ember-600">MAX AI · Vendor Intelligence</p>
           <h1 className="mt-1 text-2xl font-bold text-graphite-900 dark:text-white">Store Analytics Intelligence</h1>
           <p className="mt-1 max-w-2xl text-sm leading-6 text-graphite-600 dark:text-graphite-400">A live, vendor-scoped view of the numbers Max AI can use to explain your store's performance.</p>
         </div>
@@ -79,7 +79,7 @@ export default function MaxAiAnalyticsPage() {
       {data && <>
         <section className="mt-6 rounded-2xl border border-graphite-200 bg-graphite-950 p-5 text-white shadow-card dark:border-graphite-700">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-cyan-300">Your Store ID</p><div className="mt-2 flex flex-wrap items-center gap-2"><code className="rounded-lg bg-white/10 px-3 py-2 font-mono text-sm font-bold">{data.store.storeId}</code><button onClick={() => void copy(data.store.storeId)} className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 px-3 py-2 text-xs font-semibold hover:bg-white/10"><Copy className="h-3.5 w-3.5"/>Copy</button></div><p className="mt-2 text-xs text-white/60">Max AI uses this ID to identify exactly which store it should analyze.</p></div>
+            <div><p className="text-xs font-bold text-cyan-300">Your Store ID</p><div className="mt-2 flex flex-wrap items-center gap-2"><code className="rounded-lg bg-white/10 px-3 py-2 font-mono text-sm font-bold">{data.store.storeId}</code><button onClick={() => void copy(data.store.storeId)} className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 px-3 py-2 text-xs font-semibold hover:bg-white/10"><Copy className="h-3.5 w-3.5"/>Copy</button></div><p className="mt-2 text-xs text-white/60">Max AI uses this ID to identify exactly which store it should analyze.</p></div>
             <div className="flex flex-wrap gap-2"><Link href={`/store/${encodeURIComponent(data.store.slug)}`} target="_blank" className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-3 py-2 text-xs font-semibold hover:bg-white/10">View store <ExternalLink className="h-3.5 w-3.5"/></Link><a href="https://max-ai.name.ng/max" target="_blank" rel="noreferrer" onClick={() => void copy(buildPrompt())} className="inline-flex items-center gap-2 rounded-lg bg-white px-3 py-2 text-xs font-bold text-graphite-900 hover:bg-cloud-100"><Bot className="h-3.5 w-3.5"/>Open Max AI</a></div>
           </div>
         </section>
@@ -117,7 +117,7 @@ export default function MaxAiAnalyticsPage() {
 }
 
 function Stat({ icon: Icon, label, value }: { icon: typeof Eye; label: string; value: string }) { return <div className="rounded-card border border-graphite-200 bg-white p-4 dark:border-graphite-700 dark:bg-graphite-900"><Icon className="h-4 w-4 text-ember-600"/><p className="mt-3 text-xs text-graphite-500">{label}</p><p className="mt-1 font-mono text-lg font-bold text-graphite-900 dark:text-white">{value}</p></div>; }
-function Panel({ title, children }: { title: string; children: React.ReactNode }) { return <section className="rounded-card border border-graphite-200 bg-white p-5 dark:border-graphite-700 dark:bg-graphite-900"><h2 className="mb-3 text-sm font-bold uppercase tracking-wide text-graphite-600 dark:text-graphite-300">{title}</h2><div className="flex flex-col gap-1.5">{children}</div></section>; }
+function Panel({ title, children }: { title: string; children: React.ReactNode }) { return <section className="rounded-card border border-graphite-200 bg-white p-5 dark:border-graphite-700 dark:bg-graphite-900"><h2 className="mb-3 text-sm font-bold text-graphite-600 dark:text-graphite-300">{title}</h2><div className="flex flex-col gap-1.5">{children}</div></section>; }
 function Row({ left, right }: { left: string; right: string }) { return <div className="flex items-center justify-between gap-3 rounded-lg border border-graphite-100 px-3 py-2 text-sm dark:border-graphite-800"><span className="truncate text-graphite-700 dark:text-graphite-200">{left}</span><span className="shrink-0 font-mono text-xs text-graphite-500">{right}</span></div>; }
 function Empty({ text }: { text: string }) { return <p className="text-sm text-graphite-500">{text}</p>; }
 function Insight({ title, body, warning = false }: { title: string; body: string; warning?: boolean }) { return <div className={`mt-4 rounded-card border p-4 ${warning ? "border-gold-200 bg-gold-50 dark:border-gold-500/30 dark:bg-gold-950/20" : "border-graphite-200 bg-cloud-50 dark:border-graphite-700 dark:bg-graphite-950"}`}><div className="flex items-start gap-3">{warning ? <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-gold-600"/> : <TrendingUp className="mt-0.5 h-5 w-5 shrink-0 text-ember-600" />}<div><p className="text-sm font-bold text-graphite-900 dark:text-white">{title}</p><p className="mt-1 text-sm leading-6 text-graphite-600 dark:text-graphite-300">{body}</p></div></div></div>; }

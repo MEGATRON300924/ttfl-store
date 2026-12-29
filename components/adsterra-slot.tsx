@@ -88,7 +88,7 @@ export function AdsterraSlot({
       aria-label="Advertisement"
       className={className}
     >
-      <p className="mb-2 text-center text-[10px] font-medium uppercase tracking-wider text-graphite-400">
+      <p className="mb-2 text-center text-[10px] font-medium text-graphite-400">
         Advertisement
       </p>
       <div

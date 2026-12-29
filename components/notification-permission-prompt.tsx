@@ -63,7 +63,7 @@ export function NotificationPermissionPrompt() {
           <span className="grid h-12 w-12 place-items-center rounded-2xl bg-ember-100 text-ember-700 dark:bg-ember-900/40 dark:text-ember-300"><BellRing className="h-6 w-6" /></span>
           <button type="button" onClick={dismiss} aria-label="Close notification prompt" className="rounded-full p-2 text-graphite-500 hover:bg-cloud-100 dark:hover:bg-graphite-800"><X className="h-4 w-4" /></button>
         </div>
-        <p className="mt-5 text-xs font-bold uppercase tracking-[0.16em] text-ember-600">Stay in the loop</p>
+        <p className="mt-5 text-xs font-bold text-ember-600">Stay in the loop</p>
         <h2 id="notification-prompt-title" className="mt-1 text-xl font-bold tracking-tight text-graphite-900 dark:text-white">Allow TTFL Store notifications?</h2>
         <p className="mt-2 text-sm leading-6 text-graphite-600 dark:text-graphite-300">Get browser alerts for important order updates, account activity, and products you’ve joined the waitlist for. You can change your browser permission anytime.</p>
         <div className="mt-4 flex items-center gap-2 text-xs text-graphite-500 dark:text-graphite-400"><ShieldCheck className="h-4 w-4 shrink-0" />You’re in control. We’ll only ask once unless you revisit settings.</div>

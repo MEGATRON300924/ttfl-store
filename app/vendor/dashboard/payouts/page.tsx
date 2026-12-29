@@ -63,7 +63,7 @@ export default function VendorPayoutsPage() {
   return (
     <div className="shell py-8">
       <div className="max-w-3xl">
-        <p className="text-xs font-semibold uppercase tracking-wide text-ember-600">Vendor finance</p>
+        <p className="text-xs font-semibold text-ember-600">Vendor finance</p>
         <h1 className="mt-1 text-2xl font-bold text-graphite-900">Payouts</h1>
         <p className="mt-2 text-sm leading-6 text-graphite-600">TTFL Store uses Paystack split payments. Your commission is deducted at checkout and your vendor share is sent to your connected bank account automatically.</p>
 

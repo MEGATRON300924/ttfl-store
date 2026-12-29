@@ -18,4 +18,4 @@ export default async function EventDetailPage({params}:{params:{slug:string}}){
     </div>
   </div>
 }
-function Info({icon,label,value}:{icon:React.ReactNode;label:string;value:string}){return <div className="rounded-card border border-graphite-200 p-4 dark:border-graphite-700"><div className="flex items-center gap-2 text-graphite-400">{icon}<span className="text-xs font-bold uppercase tracking-wide">{label}</span></div><p className="mt-2 text-sm font-semibold text-graphite-900 dark:text-white">{value}</p></div>}
+function Info({icon,label,value}:{icon:React.ReactNode;label:string;value:string}){return <div className="rounded-card border border-graphite-200 p-4 dark:border-graphite-700"><div className="flex items-center gap-2 text-graphite-400">{icon}<span className="text-xs font-bold ">{label}</span></div><p className="mt-2 text-sm font-semibold text-graphite-900 dark:text-white">{value}</p></div>}

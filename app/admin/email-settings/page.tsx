@@ -74,10 +74,10 @@ export default function AdminEmailSettingsPage() {
               <div className="min-w-0 flex-1">
                 <h2 className="font-bold text-graphite-900">Provider configuration</h2>
                 <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                  <div><p className="text-xs font-semibold uppercase tracking-wide text-graphite-500">Provider</p><p className="mt-1 font-semibold text-graphite-900">{status.provider}</p></div>
-                  <div><p className="text-xs font-semibold uppercase tracking-wide text-graphite-500">Sender</p><p className="mt-1 break-all font-semibold text-graphite-900">{status.from}</p></div>
-                  <div><p className="text-xs font-semibold uppercase tracking-wide text-graphite-500">Admin notifications</p><p className="mt-1 break-all font-semibold text-graphite-900">{status.adminNotificationEmail || "Not configured"}</p></div>
-                  <div><p className="text-xs font-semibold uppercase tracking-wide text-graphite-500">Configuration</p><p className="mt-1 inline-flex items-center gap-1 font-semibold">{status.configured ? <><CheckCircle2 className="h-4 w-4 text-verified-600" /> Ready</> : <><AlertTriangle className="h-4 w-4 text-ember-600" /> Not ready</>}</p></div>
+                  <div><p className="text-xs font-semibold text-graphite-500">Provider</p><p className="mt-1 font-semibold text-graphite-900">{status.provider}</p></div>
+                  <div><p className="text-xs font-semibold text-graphite-500">Sender</p><p className="mt-1 break-all font-semibold text-graphite-900">{status.from}</p></div>
+                  <div><p className="text-xs font-semibold text-graphite-500">Admin notifications</p><p className="mt-1 break-all font-semibold text-graphite-900">{status.adminNotificationEmail || "Not configured"}</p></div>
+                  <div><p className="text-xs font-semibold text-graphite-500">Configuration</p><p className="mt-1 inline-flex items-center gap-1 font-semibold">{status.configured ? <><CheckCircle2 className="h-4 w-4 text-verified-600" /> Ready</> : <><AlertTriangle className="h-4 w-4 text-ember-600" /> Not ready</>}</p></div>
                 </div>
               </div>
             </div>

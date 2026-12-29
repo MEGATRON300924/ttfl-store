@@ -167,7 +167,7 @@ export default function DocsPage() {
     <div className="shell py-8 sm:py-12">
       <div className="mx-auto max-w-6xl">
         <header className="text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-ember-600">TTFL Store documentation</p>
+          <p className="text-xs font-bold text-ember-600">TTFL Store documentation</p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-graphite-900 dark:text-white sm:text-4xl">Everything you need to use TTFL Store</h1>
           <p className="mx-auto mt-3 max-w-3xl text-sm leading-6 text-graphite-600 dark:text-graphite-400 sm:text-base">
             A detailed guide to shopping, selling, orders, payments, delivery tracking, support, vendor tools, and administration on TTFL Store.
@@ -195,7 +195,7 @@ export default function DocsPage() {
           <div className="flex items-center gap-3">
             <BookOpen className="h-5 w-5 text-ember-600" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">01 · Customers</p>
+              <p className="text-xs font-bold text-ember-600">01 · Customers</p>
               <h2 className="text-2xl font-bold text-graphite-900 dark:text-white">How shopping on TTFL Store works</h2>
             </div>
           </div>
@@ -216,7 +216,7 @@ export default function DocsPage() {
           <div className="flex items-start gap-3">
             <CreditCard className="mt-0.5 h-5 w-5 text-ember-600" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">Payments</p>
+              <p className="text-xs font-bold text-ember-600">Payments</p>
               <h2 className="mt-1 text-xl font-bold text-graphite-900 dark:text-white">What happens during checkout?</h2>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-graphite-600 dark:text-graphite-400">
                 TTFL calculates the order from server-side product and cart data. When checkout is available, the customer is sent to Paystack to complete payment. TTFL then verifies the payment reference, amount, currency, and payment status before finalizing the order. A successful confirmation moves the order into the appropriate fulfilment flow.
@@ -226,7 +226,7 @@ export default function DocsPage() {
           <div className="mt-5 grid gap-3 sm:grid-cols-4">
             {["Cart total", "Checkout", "Paystack", "Verified order"].map((label, index) => (
               <div key={label} className="rounded-card border border-graphite-100 bg-cloud-100 p-4 text-center dark:border-graphite-800 dark:bg-graphite-950">
-                <span className="text-xs font-bold uppercase tracking-wider text-graphite-500">Step {index + 1}</span>
+                <span className="text-xs font-bold text-graphite-500">Step {index + 1}</span>
                 <p className="mt-1 text-sm font-bold text-graphite-900 dark:text-white">{label}</p>
               </div>
             ))}
@@ -241,7 +241,7 @@ export default function DocsPage() {
           <div className="flex items-center gap-3">
             <Store className="h-5 w-5 text-ember-600" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">02 · Vendors</p>
+              <p className="text-xs font-bold text-ember-600">02 · Vendors</p>
               <h2 className="text-2xl font-bold text-graphite-900 dark:text-white">Running a TTFL Store</h2>
             </div>
           </div>
@@ -253,7 +253,7 @@ export default function DocsPage() {
           <div className="flex items-center gap-3">
             <Truck className="h-5 w-5 text-ember-600" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">03 · Tracking</p>
+              <p className="text-xs font-bold text-ember-600">03 · Tracking</p>
               <h2 className="text-2xl font-bold text-graphite-900 dark:text-white">Understanding order tracking</h2>
             </div>
           </div>
@@ -278,7 +278,7 @@ export default function DocsPage() {
           <div className="flex items-start gap-3">
             <ShieldCheck className="mt-0.5 h-5 w-5 text-verified-700" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-verified-700">04 · Administrators</p>
+              <p className="text-xs font-bold text-verified-700">04 · Administrators</p>
               <h2 className="mt-1 text-xl font-bold text-graphite-900 dark:text-white">Administration guide</h2>
               <p className="mt-2 text-sm leading-6 text-graphite-600 dark:text-graphite-400">The admin area is for authorized platform operators. Use it to moderate marketplace activity, manage vendors, oversee operational issues, and review sensitive platform information.</p>
             </div>
@@ -294,7 +294,7 @@ export default function DocsPage() {
           <div className="flex items-center gap-3">
             <Activity className="h-5 w-5 text-ember-600" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">05 · Platform concepts</p>
+              <p className="text-xs font-bold text-ember-600">05 · Platform concepts</p>
               <h2 className="text-2xl font-bold text-graphite-900 dark:text-white">Important things to understand</h2>
             </div>
           </div>
@@ -315,7 +315,7 @@ export default function DocsPage() {
           <div className="flex items-center gap-3">
             <FileText className="h-5 w-5 text-ember-600" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">06 · Visual documentation</p>
+              <p className="text-xs font-bold text-ember-600">06 · Visual documentation</p>
               <h2 className="text-2xl font-bold text-graphite-900 dark:text-white">Recommended screenshots and diagrams</h2>
             </div>
           </div>
@@ -346,7 +346,7 @@ export default function DocsPage() {
           <div className="flex items-start gap-3">
             <Activity className="mt-0.5 h-5 w-5 text-ember-600" />
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-600">07 · Error codes & troubleshooting</p>
+              <p className="text-xs font-bold text-ember-600">07 · Error codes & troubleshooting</p>
               <h2 className="mt-1 text-2xl font-bold text-graphite-900 dark:text-white">TTFL Store error code reference</h2>
               <p className="mt-2 max-w-4xl text-sm leading-6 text-graphite-600 dark:text-graphite-400">
                 This section is designed as a customer-support reference and can also be supplied to an AI assistant. When a customer gives an error code, use the exact code below, explain its meaning in plain language, and give the listed next step. Do not invent a meaning for an unknown code.
@@ -404,7 +404,7 @@ export default function DocsPage() {
         </section>
 
         <section className="mt-10 rounded-card border border-graphite-200 bg-graphite-950 p-6 text-white">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-ember-400">08 · AI knowledge-base guidance</p>
+          <p className="text-xs font-bold text-ember-400">08 · AI knowledge-base guidance</p>
           <h2 className="mt-1 text-2xl font-bold">TTFL Store information for AI assistants</h2>
           <div className="mt-4 grid gap-4 md:grid-cols-2">
             <div>
