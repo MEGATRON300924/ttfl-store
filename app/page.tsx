@@ -5,31 +5,30 @@ import { AdSenseLoader } from "@/components/adsense-loader";
 import { AdsterraBanner } from "@/components/adsterra-banner";
 import { BlackFridayShoppingPrompt } from "@/components/black-friday-shopping-prompt"; import { Hero } from "@/components/hero"; import { Section } from "@/components/section"; import { CategoryGrid } from "@/components/category-grid"; import { ProductCard } from "@/components/product-card"; import { StoreCard } from "@/components/store-card"; import { SponsoredStoreCard } from "@/components/sponsored-store-card"; import { api } from "@/lib/api-client"; import type { ApiProduct,StoreBadge,VendorTier } from "@/lib/api-types"; import { categories } from "@/lib/mock-data"; import type { Product } from "@/lib/mock-data"; import { isVideoUrl } from "@/lib/media"; import Link from "next/link"; import { CalendarDays } from "lucide-react";
 export async function generateMetadata(): Promise<Metadata> {
-  const fallbackTitle = "TTFL Store Black Friday 2026 | Black Friday Deals in Nigeria";
-  const fallbackDescription = "Get ready for TTFL Store Black Friday 2026, November 23–30. Discover Black Friday deals, limited-time offers and products from vendors across Nigeria.";
+  const fallbackTitle = "TTFL Store — Nigeria’s Online Marketplace";
+  const fallbackDescription = "Shop phones, electronics, fashion and more from sellers across Nigeria. Pay at checkout with Paystack, chat on WhatsApp or buy from the seller’s link.";
   let title = fallbackTitle;
   let description = fallbackDescription;
+  let campaignLive = false;
 
   try {
     const response = await api.get<{ campaign: { headline: string; subheadline: string }; isLive: boolean }>("/api/settings/black-friday/public");
     if (response.isLive) {
+      campaignLive = true;
       title = `${response.campaign.headline} | Black Friday Deals in Nigeria`;
       description = response.campaign.subheadline;
     }
   } catch {
-    // Keep the Black Friday launch SEO available if the campaign API is temporarily unavailable.
+    // Keep the everyday marketplace SEO if the campaign API is temporarily unavailable.
   }
 
   const keywords = [
-    "TTFL Store Black Friday 2026",
-    "Black Friday deals Nigeria",
-    "Black Friday 2026 Nigeria",
-    "TTFL Store Black Friday",
-    "Black Friday shopping Nigeria",
-    "online shopping deals Nigeria",
-    "limited-time offers Nigeria",
+    "TTFL Store",
     "TTFL Store Nigeria",
     "Nigerian online marketplace",
+    "online shopping Nigeria",
+    "buy and sell online in Nigeria",
+    ...(campaignLive ? ["Black Friday deals Nigeria", "TTFL Store Black Friday"] : []),
   ];
 
   return {
@@ -45,9 +44,9 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       url: SITE_URL,
       locale: "en_NG",
-      images: [{ url: "/ttflstore.jpg", width: 1200, height: 630, alt: "TTFL Store Black Friday 2026" }],
+      images: [{ url: "/ttflstore.png", width: 1200, height: 630, alt: "TTFL Store" }],
     },
-    twitter: { card: "summary_large_image", title, description, images: ["/ttflstore.jpg"] },
+    twitter: { card: "summary_large_image", title, description, images: ["/ttflstore.png"] },
   };
 }
 
