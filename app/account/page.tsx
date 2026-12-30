@@ -114,6 +114,7 @@ export default function AccountPage() {
         <h2 className="text-sm font-bold text-graphite-600">Quick actions</h2>
         <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           <Link href="/orders/track" className="flex items-center gap-3 rounded-card border border-graphite-200 p-3 text-sm font-semibold text-graphite-800 hover:bg-cloud-100"><Truck className="h-4 w-4 text-ember-600" />Track an order</Link>
+          <Link href="/offers" className="flex items-center gap-3 rounded-card border border-graphite-200 p-3 text-sm font-semibold text-graphite-800 hover:bg-cloud-100"><ShoppingBag className="h-4 w-4 text-ember-600" />My offers</Link>
           <Link href="/sell" className="flex items-center gap-3 rounded-card border border-graphite-200 p-3 text-sm font-semibold text-graphite-800 hover:bg-cloud-100"><Store className="h-4 w-4 text-ember-600" />Start selling</Link>
           <Link href="/wishlist" className="flex items-center gap-3 rounded-card border border-graphite-200 p-3 text-sm font-semibold text-graphite-800 hover:bg-cloud-100"><Heart className="h-4 w-4 text-ember-600" />Saved products</Link>
           <Link href="/support" className="flex items-center gap-3 rounded-card border border-graphite-200 p-3 text-sm font-semibold text-graphite-800 hover:bg-cloud-100"><UserRound className="h-4 w-4 text-ember-600" />Get support</Link>

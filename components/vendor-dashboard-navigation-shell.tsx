@@ -18,6 +18,7 @@ const NAV_GROUPS = [
     { href: "/vendor/dashboard/products", icon: Package, title: "Products" },
     { href: "/vendor/dashboard/services", icon: Wrench, title: "Services" },
     { href: "/vendor/dashboard/orders", icon: ShoppingBag, title: "Orders" },
+    { href: "/vendor/dashboard/offers", icon: Ticket, title: "Offers" },
     { href: "/vendor/dashboard/bookings", icon: CalendarDays, title: "Bookings" },
   ]},
   { label: "Growth", items: [
