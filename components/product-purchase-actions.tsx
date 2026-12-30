@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Minus, Plus, MessageCircle, ExternalLink, ShoppingCart } from "lucide-react";
 import { useCart } from "@/lib/cart-context";
+import { MakeOffer } from "@/components/make-offer";
 import { api } from "@/lib/api-client";
 import type { ApiProduct, ApiProductVariation } from "@/lib/api-types";
 
@@ -38,5 +39,6 @@ export function ProductPurchaseActions({ product, selectedVariant = null }: { pr
   return <div className="flex flex-col gap-3">
     <div className="flex items-center gap-3"><span className="text-sm font-medium text-graphite-700">Quantity</span><div className="flex items-center rounded-card border border-graphite-200"><button onClick={() => setQuantity((q) => Math.max(1, q - 1))} className="grid h-9 w-9 place-items-center text-graphite-700 hover:bg-cloud-100" aria-label="Decrease quantity"><Minus className="h-3.5 w-3.5" /></button><span className="w-10 text-center font-mono text-sm">{quantity}</span><button onClick={() => setQuantity((q) => Math.min(product.stock, q + 1))} className="grid h-9 w-9 place-items-center text-graphite-700 hover:bg-cloud-100" aria-label="Increase quantity"><Plus className="h-3.5 w-3.5" /></button></div><span className="text-xs text-graphite-400">{product.stock} {product.specifications?._productType === "pre-order" ? "pre-orders available" : "in stock"}</span></div>
     <div className="flex flex-col gap-2 sm:flex-row"><button onClick={() => addLineToCart(false)} disabled={outOfStock} className="flex flex-1 items-center justify-center gap-2 rounded-card border border-graphite-300 px-5 py-3.5 text-sm font-semibold text-graphite-900 hover:bg-cloud-100 disabled:opacity-50"><ShoppingCart className="h-4 w-4" />Add to cart</button><button onClick={() => addLineToCart(true)} disabled={outOfStock} className="flex-1 rounded-card bg-ember-600 px-5 py-3.5 text-sm font-semibold text-white hover:bg-ember-700 disabled:opacity-50">{outOfStock ? "Out of stock" : product.specifications?._productType === "pre-order" ? "Pre-order now" : "Buy now"}</button></div>
+    <MakeOffer productId={product.id} slug={product.slug} variantKey={selectedVariant?.key} listPrice={variantPrice} quantity={Math.min(quantity, 10)} />
   </div>;
 }

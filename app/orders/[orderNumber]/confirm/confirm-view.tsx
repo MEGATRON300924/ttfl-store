@@ -47,7 +47,10 @@ export function OrderConfirmView() {
     setOrder(confirmedOrder);
     setStatus("success");
     setPaymentReceived(true);
-    cart.clear();
+    // Paying an accepted offer doesn't use the cart, so leave the buyer's cart as it was.
+    let keepCart = false;
+    try { keepCart = window.localStorage.getItem("ttfl.keepCart") === confirmedOrder.orderNumber; } catch {}
+    if (!keepCart) cart.clear();
 
     const code = getStoredAffiliateCode();
     const sessionId = getStoredAffiliateSession();
