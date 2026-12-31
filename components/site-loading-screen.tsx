@@ -27,7 +27,7 @@ export function SiteLoadingScreen() {
         <div className="relative grid h-20 w-20 place-items-center">
           <span className="absolute inset-0 animate-ping rounded-full bg-ember-100 opacity-60" />
           <span className="absolute inset-2 animate-spin rounded-full border-2 border-ember-100 border-t-ember-600" />
-          <img src="/ttflstore.png" alt="TTFL Store" className="relative h-12 w-12 rounded-xl object-contain" />
+          <img src="/logo-square.png" alt="TTFL Store" className="relative h-12 w-12 rounded-xl object-contain" />
         </div>
         <div>
           <p className="text-lg font-extrabold tracking-tight text-graphite-900 dark:text-white">TTFL Store</p>

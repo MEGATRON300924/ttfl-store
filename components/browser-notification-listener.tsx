@@ -39,8 +39,8 @@ export function BrowserNotificationListener() {
           if (!active || !registration) break;
           await registration.showNotification(item.title, {
             body: item.body,
-            icon: "/ttflstore.png",
-            badge: "/ttflstore.png",
+            icon: "/logo-square.png",
+            badge: "/logo-square.png",
             tag: "ttfl-" + item.id,
             data: { url: item.url || "/notifications" },
           });

@@ -15,7 +15,7 @@ export default function BasicConfirmedPage() {
 
       <div className="mx-auto max-w-2xl">
         <div className="mb-8 flex items-center justify-center gap-3">
-          <img src="/ttflstore.png" alt="TTFL Store logo" className="h-12 w-12 rounded-xl object-contain" />
+          <img src="/logo-square.png" alt="TTFL Store logo" className="h-12 w-12 rounded-xl object-contain" />
           <div className="leading-tight">
             <p className="text-sm font-extrabold tracking-tight text-slate-900">THE TRON FORGE LIMITED</p>
             <p className="mt-1 text-xs font-medium tracking-[0.18em] text-slate-500">ADVERTISING SERVICES</p>
