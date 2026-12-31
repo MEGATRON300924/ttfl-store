@@ -1,10 +1,11 @@
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { canServeAdSenseForRequest } from "@/lib/adsense-eligibility";
 import { AdSenseLoader } from "@/components/adsense-loader";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AlertTriangle, ExternalLink, MapPin, MessageCircle, Star } from "lucide-react";
+import { AlertTriangle, ExternalLink, MapPin, Star } from "lucide-react";
 import { api, ApiError } from "@/lib/api-client";
 import { formatNaira } from "@/lib/mock-data";
 import type { ApiProduct, ApiProductVariation, StoreBadge } from "@/lib/api-types";
@@ -522,7 +523,7 @@ export default async function ProductPage({ params }: { params: { slug: string }
               )}
               <span className="flex items-center gap-1">
                 {product.sellingMethod === "EXTERNAL_LINK" && <ExternalLink className="h-3.5 w-3.5" />}
-                {product.sellingMethod === "WHATSAPP" && <MessageCircle className="h-3.5 w-3.5" />}
+                {product.sellingMethod === "WHATSAPP" && <WhatsAppIcon className="h-3.5 w-3.5" />}
                 {product.sellingMethod === "CHECKOUT" && "TTFL Store checkout"}
                 {product.sellingMethod === "EXTERNAL_LINK" && "Sold on seller's site"}
                 {product.sellingMethod === "WHATSAPP" && "Sold via WhatsApp"}

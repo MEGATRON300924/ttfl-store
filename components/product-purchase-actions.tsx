@@ -1,8 +1,9 @@
 "use client";
 
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Minus, Plus, MessageCircle, ExternalLink, ShoppingCart } from "lucide-react";
+import { Minus, Plus, ExternalLink, ShoppingCart } from "lucide-react";
 import { useCart } from "@/lib/cart-context";
 import { MakeOffer } from "@/components/make-offer";
 import { api } from "@/lib/api-client";
@@ -34,7 +35,7 @@ export function ProductPurchaseActions({ product, selectedVariant = null }: { pr
   if (outOfStock) return <div role="status" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-center dark:border-red-900/50 dark:bg-red-950/20"><p className="text-sm font-bold tracking-wide text-red-700 dark:text-red-300">SOLD OUT</p><p className="mt-1 text-xs text-red-600 dark:text-red-400">This product is currently unavailable.</p></div>;
 
   if (product.sellingMethod === "EXTERNAL_LINK") return <button onClick={handleReferralClick} disabled={redirecting} className="flex w-full items-center justify-center gap-2 rounded-card bg-graphite-900 px-5 py-3.5 text-sm font-semibold text-white hover:bg-graphite-800 disabled:opacity-60"><ExternalLink className="h-4 w-4" />{redirecting ? "Opening…" : "Buy on seller's website"}</button>;
-  if (product.sellingMethod === "WHATSAPP") return <button onClick={handleReferralClick} disabled={redirecting} className="flex w-full items-center justify-center gap-2 rounded-card bg-verified-600 px-5 py-3.5 text-sm font-semibold text-white hover:bg-verified-700 disabled:opacity-60"><MessageCircle className="h-4 w-4" />{redirecting ? "Opening…" : "Contact seller on WhatsApp"}</button>;
+  if (product.sellingMethod === "WHATSAPP") return <button onClick={handleReferralClick} disabled={redirecting} className="flex w-full items-center justify-center gap-2 rounded-card bg-[#25D366] px-5 py-3.5 text-sm font-bold text-white hover:bg-[#20BD5A] disabled:opacity-60"><WhatsAppIcon className="h-5 w-5" />{redirecting ? "Opening…" : "Contact seller on WhatsApp"}</button>;
 
   return <div className="flex flex-col gap-3">
     <div className="flex items-center gap-3"><span className="text-sm font-medium text-graphite-700">Quantity</span><div className="flex items-center rounded-card border border-graphite-200"><button onClick={() => setQuantity((q) => Math.max(1, q - 1))} className="grid h-9 w-9 place-items-center text-graphite-700 hover:bg-cloud-100" aria-label="Decrease quantity"><Minus className="h-3.5 w-3.5" /></button><span className="w-10 text-center font-mono text-sm">{quantity}</span><button onClick={() => setQuantity((q) => Math.min(product.stock, q + 1))} className="grid h-9 w-9 place-items-center text-graphite-700 hover:bg-cloud-100" aria-label="Increase quantity"><Plus className="h-3.5 w-3.5" /></button></div><span className="text-xs text-graphite-400">{product.stock} {product.specifications?._productType === "pre-order" ? "pre-orders available" : "in stock"}</span></div>
